@@ -6,7 +6,7 @@
 <meta name="description" content="Named sport work by Lyle Holt and where it was published: AFL Canberra, Hockey ACT, Invictus Australia, American Football ACT and more.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Lyle’s Lens"><meta property="og:title" content="Sports photography and video work, Canberra"><meta property="og:description" content="Named sport work by Lyle Holt and where it was published: AFL Canberra, Hockey ACT, Invictus Australia, American Football ACT and more."><meta property="og:image" content="https://lyleslens.com/assets/c/port-afl.jpg"><meta property="og:url" content="https://lyleslens.com/work/"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://lyleslens.com/work/">
-<link rel="stylesheet" href="/site.css?v=261129t"><link rel="stylesheet" href="/work.css?v=261129c">
+<link rel="stylesheet" href="/site.css?v=261129u"><link rel="stylesheet" href="/work.css?v=261129c">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Work", "url": "https://lyleslens.com/work/", "about": "Sports photography and video by Lyle Holt, Canberra, and where it was published", "author": {"@type": "Person", "name": "Lyle Holt", "jobTitle": "Sports photographer and videographer"}, "publisher": {"@id": "https://lyleslens.com/#business"}}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1S16LPGESH"></script>
@@ -178,9 +178,18 @@
     </div>
     <form id="enquiry" novalidate>
       <label class="af"><span class="lt">Name <span class="req">(required)</span></span><input name="name" autocomplete="name" required aria-describedby="err-name"><span class="err" id="err-name" hidden>Add your name.</span></label>
-      <label class="af"><span class="lt">Organisation</span><input name="org" autocomplete="organization"></label>
+      <label class="af"><span class="lt">Organisation <span class="req">(required)</span></span><input name="org" autocomplete="organization" required aria-describedby="err-org"><span class="err" id="err-org" hidden>Add your organisation.</span></label>
       <label class="af"><span class="lt">Email <span class="req">(required)</span></span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email"><span class="err" id="err-email" hidden>Add a working email address.</span></label>
-      <label class="af"><span class="lt">What are you planning, and when?</span><textarea name="need"></textarea></label>
+      <fieldset class="svc-pick"><legend>What do you need?</legend>
+        <label><input type="checkbox" name="service" value="Game days"> Game days</label>
+        <label><input type="checkbox" name="service" value="Team portraits and media days"> Team portraits and media days</label>
+        <label><input type="checkbox" name="service" value="Events"> Events</label>
+        <label><input type="checkbox" name="service" value="Video"> Video</label>
+        <label><input type="checkbox" name="service" value="Drone"> Drone</label>
+      </fieldset>
+      <label class="af"><span class="lt">When is it?</span><input name="when"></label>
+      <label class="af"><span class="lt">What are you planning?</span><textarea name="need"></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
       <p class="form-msg" role="status" aria-live="polite"></p>
       <div><button class="btn af" type="submit">Send to Lyle</button></div>
       <p class="email">Or email <a href="mailto:lyle.holt@lyleslens.com">lyle.holt@lyleslens.com</a></p>
@@ -191,16 +200,7 @@
   <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer. His work includes the Canberra Chill, Hockey ACT, Hockey Australia’s Under 21 National Championships and AFL Canberra.</p>
   <p><a href="/portraits/">Profile portraits</a> · <a href="https://www.instagram.com/lyleslens/">Instagram</a> · Canberra, Ngunnawal Country</p>
 </footer>
-<script>
-  document.getElementById('enquiry').addEventListener('submit', e => {
-    e.preventDefault(); const f = e.target, msg = f.querySelector('.form-msg');
-    const bad = [...f.querySelectorAll('[required]')].filter(i => !i.value.trim() || (i.type === 'email' && !/^\S+@\S+\.\S+$/.test(i.value)));
-    f.querySelectorAll('[required]').forEach(i => { const on = bad.includes(i); i.toggleAttribute('aria-invalid', on); const er = document.getElementById(i.getAttribute('aria-describedby')); if (er) er.hidden = !on; });
-    msg.textContent = bad.length ? 'Add your name and a working email, and I’ll get back to you.' : 'Your email app should open with your note ready to send. If it doesn’t, email me at the address below.';
-    if (!bad.length) { const to = (f.querySelector('.email a').getAttribute('href') || '').replace(/^mailto:/, ''); const v = n => (f.querySelector('[name=' + n + ']').value || '').trim(); const subject = 'Enquiry from ' + v('name') + (v('org') ? ', ' + v('org') : ''); const body = v('need') + '\n\n' + v('name') + (v('org') ? '\n' + v('org') : '') + '\n' + v('email'); if (window.gtag) gtag('event', 'form_submit', { link_subject: subject, page_path: location.pathname }); location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); }
-    if (bad.length) bad[0].focus();
-  });
-</script>
 <script src="/motion.js?v=261129a"></script>
+<script src="/form.js?v=261129a" defer></script>
 </body>
 </html>
