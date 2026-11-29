@@ -63,7 +63,8 @@ window.mountCube = function mountCube(root, namesEl) {
     focus = k; focusUntil = performance.now() + hold; if (fromName) settleIdx = (ORDER.indexOf(k) + 1) % ORDER.length;
     cube.style.transition = 'transform 1.1s cubic-bezier(.16,1,.3,1), scale .9s cubic-bezier(.16,1,.3,1)'; render();
     setTimeout(() => { if (focus === k) cube.style.transition = 'scale .9s cubic-bezier(.16,1,.3,1)'; }, 1150);
-    faces[k].next = performance.now() + 3000; setLive(k); setTimeout(playVisible, 1200);
+    // 29 Nov 2026 (Lyle): fair focus. An idle landing holds one shot for the whole settle; tapping a service name browses its shots every few seconds.
+    faces[k].next = fromName ? performance.now() + 3000 : Infinity; setLive(k); setTimeout(playVisible, 1200);
     if (fromName) { const r = stage.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
   }
   function advance(k) {
@@ -113,10 +114,10 @@ window.mountCube = function mountCube(root, namesEl) {
   function loop(now) {
     const dt = Math.min(64, now - last); last = now;
     if (!paused && onScreen) {
-      if (focus && now > focusUntil) { focus = null; nextSettle = now + 3200; cube.style.transition = 'transform 1.4s cubic-bezier(.16,1,.3,1), scale .9s cubic-bezier(.16,1,.3,1)'; render(); setTimeout(() => { cube.style.transition = 'scale .9s cubic-bezier(.16,1,.3,1)'; }, 1450); }
+      if (focus && now > focusUntil) { const left = focus; focus = null; setTimeout(() => advance(left), 700); nextSettle = now + 3200; cube.style.transition = 'transform 1.4s cubic-bezier(.16,1,.3,1), scale .9s cubic-bezier(.16,1,.3,1)'; render(); setTimeout(() => { cube.style.transition = 'scale .9s cubic-bezier(.16,1,.3,1)'; }, 1450); }
       if (!focus && !dragging && now > nextSettle) { focusFace(ORDER[settleIdx], false, 6500); settleIdx = (settleIdx + 1) % ORDER.length; }
       if (!focus && !dragging) { vel += (IDLE * Math.sign(vel || 1) - vel) * Math.min(1, dt / 900); yaw += vel * dt; tilt += (16 - tilt) * Math.min(1, dt / 2500); render(); }
-      for (const k in faces) if (now > faces[k].next) advance(k);
+      if (focus && now > faces[focus].next) advance(focus); // only the face in front changes; every shot gets its turn when its face lands
       if ((tick += dt) > 600) { tick = 0; if (!focus) { const f = frontMost(); if (f !== shown) setLive(f); } playVisible(); }
     }
     requestAnimationFrame(loop);
