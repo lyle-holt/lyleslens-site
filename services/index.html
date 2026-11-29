@@ -1,14 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-AU">
 <head>
-<meta charset="utf-8">
-<title>Moved | Lyle's Lens</title>
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://lyleslens.com/">
-<meta http-equiv="refresh" content="0; url=/">
-<script>location.replace("/");</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sports Photography, Video and Drone Services, Canberra | Lyle's Lens</title>
+<meta name="description" content="Game days, media days, events, video and drone work for sporting organisations, from Lyle Holt in Canberra. CASA-licensed drone work is $275 an hour.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lyle’s Lens"><meta property="og:title" content="Sports photography, video and drone services, Canberra"><meta property="og:description" content="Game days, media days, events, video and drone work for sporting organisations, from Lyle Holt in Canberra. CASA-licensed drone work is $275 an hour."><meta property="og:image" content="https://lyleslens.com/assets/c/svc-game-keeper.jpg"><meta property="og:url" content="https://lyleslens.com/services/"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lyleslens.com/services/">
+<link rel="stylesheet" href="/site.css?v=261129t"><link rel="stylesheet" href="/services.css?v=261129e">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://lyleslens.com/#business", "name": "Lyle's Lens", "url": "https://lyleslens.com/", "areaServed": "Canberra and region", "founder": {"@type": "Person", "name": "Lyle Holt"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Game day photography and video"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Team portraits and media days"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Event photography"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sports video and motion graphics"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Drone photography and video, Canberra"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 275, "priceCurrency": "AUD", "unitText": "hour"}}]}, "sameAs": ["https://www.instagram.com/lyleslens/", "https://www.linkedin.com/in/lyleholt/"]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1S16LPGESH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1S16LPGESH');
+  // Enquiry tracking: every enquiry path on this site is a mailto link, which GA4 does not measure natively.
+  // One event per click, and the only enquiry listener on the site (nav.js no longer sends one).
+  // Discovery Audit enquiries send discovery_audit_click (the key event set up 2026-09-07);
+  // every other enquiry (shoot, media day, portrait, aerial, general) sends email_click.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var m = href.match(/[?&]subject=([^&]*)/);
+    var subject = m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '(none)';
+    var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    var isAudit = /discovery audit/i.test(subject) || /discovery audit/i.test(text);
+    gtag('event', isAudit ? 'discovery_audit_click' : 'email_click', {
+      link_url: href,
+      link_subject: subject,
+      link_text: text,
+      page_path: window.location.pathname
+    });
+  }, true);
+</script>
 </head>
 <body>
-<p>This page has moved. <a href="/">Continue to Lyle's Lens</a>.</p>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="nav"><a class="mark af" href="/">Lyle’s <b>Lens</b></a>
+  <ul><li class="keep"><a class="af" href="/work/">Work</a></li><li class="keep"><a class="af" href="/services/" aria-current="page">Services</a></li><li class="keep"><a class="af" href="/about/">About</a></li><li class="keep"><a class="btn af" href="#talk">Talk to Lyle</a></li></ul></header>
+<main id="main">
+  <section class="s-head"><div class="wrap">
+    <h1>Services</h1>
+    <p class="lede">Photo and video for sporting organisations, from club to national body. I shoot every job myself.</p>
+    <nav aria-label="Services on this page"><ul class="jump">
+      <li><a href="#game-days">Game days</a></li>
+      <li><a href="#media-days">Team portraits and media days</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#drone">Drone</a></li>
+    </ul></nav>
+  </div></section>
+
+  <section class="svc" id="game-days"><div class="wrap">
+    <figure><img src="/assets/c/svc-game-keeper.jpg" alt="A Hockey ACT goalkeeper drops to block a shot on a blue turf" width="1400" height="933"><figcaption>Hockey ACT, Chris MacKinnon Round, 2026</figcaption></figure>
+    <div class="txt">
+      <h2>Game days</h2>
+      <p>Rounds, finals and national championships. I shoot the people around the game as well as the play.</p>
+      <ul class="gets"><li>Live selects to your social team during play</li><li>The full edited set the next day</li></ul>
+      <p class="proof-line">I’ve photographed for Hockey ACT since July 2024, including the 2026 Under 21 National Championships in Canberra, where I worked from the sideline and the warm-up pitch. I hold Hockey One League media accreditation for all grounds.</p>
+      <p class="see"><a href="/work/#hockey-act">See the Hockey ACT work</a></p>
+    </div>
+  </div></section>
+
+  <section class="svc flip" id="media-days"><div class="wrap">
+    <figure class="tall"><img src="/assets/c/svc-afl-128.jpg" alt="An AFL Canberra player smiles and holds a football in a media day portrait on white" width="733" height="1100" loading="lazy"><figcaption>AFL Canberra media day, 2026</figcaption></figure>
+    <div class="txt">
+      <h2>Team portraits and media days</h2>
+      <p>Squad portraits, headshots and full media days, from 11 to 100 people. I shoot to your brief: your backdrop, poses and crops, with room for your graphics.</p>
+      <p class="proof-line">At AFL Canberra’s 2026 media day I photographed 70 players from seven clubs, plus four umpires and a coach, in one day. The league and its clubs used the portraits in at least 85 league posts and 82 club posts, from March to October 2026.</p>
+      <p>I also photograph <a href="/portraits/">profile portraits for athletes, coaches, staff and board members</a>, one person at a time or alongside your media day.</p>
+      <p class="see"><a href="/work/#afl-canberra">See the AFL Canberra work</a></p>
+    </div>
+  </div></section>
+
+  <section class="svc" id="events"><div class="wrap">
+    <figure><img src="/assets/c/svc-aeropm-122.jpg" alt="Three award winners hold their trophies at the AeroPM rally" width="1400" height="933" loading="lazy"><figcaption>AeroPM rally awards, Canberra, 2026</figcaption></figure>
+    <div class="txt">
+      <h2>Events</h2>
+      <p>Expos, dinners, presentations and awards nights. I deliver an edited selection within 48 hours.</p>
+      <p class="proof-line">For Invictus Australia’s Defence Community Sport Expo, I delivered all 152 edited photos three days ahead of the brief. Invictus published ten of them in its national feature.</p>
+      <p class="see"><a href="/work/#invictus-australia">See the Invictus work</a></p>
+    </div>
+  </div></section>
+
+  <section class="svc flip" id="video"><div class="wrap">
+    <figure><img src="/assets/c/svc-sunrise-3064.jpg" alt="A Canberra Chill player smiles at sunrise training" width="1400" height="933" loading="lazy"><figcaption>Canberra Chill women, sunrise training, 2026</figcaption></figure>
+    <div class="txt">
+      <h2>Video</h2>
+      <p>Social clips, highlights, training films, promos and motion graphics. I film and edit, and the video works on its own or alongside the photos.</p>
+      <p class="proof-line">My Canberra Chill films include a penalty save story, a player’s farewell, the people behind the team and stop motion built from my match stills. Hockey ACT has co-published some of my reels.</p>
+      <p class="see"><a href="/work/#video">See the video work</a></p>
+    </div>
+  </div></section>
+
+  <section class="svc ink" id="drone"><div class="wrap">
+    <figure><video autoplay muted loop playsinline preload="metadata" poster="/assets/c/svc-drone-promo-poster.jpg" src="/assets/svc-drone-promo.mp4" width="1200" height="800" aria-label="From the air, a pitcher throws to a batter, then the view widens to the whole diamond"></video><figcaption>Baseball Canberra, Bandits at Eagles, from the air, 2025</figcaption></figure>
+    <div class="txt">
+      <h2>Drone photography and video, Canberra</h2>
+      <p>I shoot aerial photos and video of sports grounds, venues and events. I also photograph and film business sites and properties. A drone can bring back dated photos of things that are hard to reach, such as floodlights.</p>
+      <ul class="gets">
+        <li>CASA Remote Operator’s Certificate (ReOC) and Remote Pilot Licence (RePL)</li>
+        <li>Public liability and professional indemnity insurance</li>
+      </ul>
+      <p class="price"><b>$275 an hour</b>Added to ground coverage or on its own. Weather, venue permission and CASA rules apply. Scope and the total are confirmed in your quote.</p>
+    </div>
+  </div></section>
+
+  <section class="s-terms" id="terms"><div class="wrap">
+    <h2>Working with me</h2>
+    <ul>
+      <li>I’m your point of contact, and I shoot the photos, video and drone footage myself.</li>
+      <li>Organisation rights included. Sponsor use is licensed separately. I shoot with your website, social channels, media releases, annual reports and strategic plans in mind.</li>
+      <li>I’ll quote to suit your season and budget.</li>
+      <li>ACT Working with Vulnerable People registered.</li>
+      <li>Canberra and Queanbeyan included. Travel is quoted before booking.</li>
+    </ul>
+  </div></section>
+
+  <section class="ink talk-s" id="talk"><div class="wrap talk">
+    <div>
+      <h2 class="big">Tell me what you’re working on.</h2>
+      <p class="lede">A short note is plenty. I reply within one business day.</p>
+      <figure class="talk-portrait"><img src="/assets/lyle-portrait-b.jpg" alt="Lyle Holt in a dark jacket, lit by a warm pool of light" width="950" height="1376" loading="lazy"></figure>
+    </div>
+    <form id="enquiry" novalidate>
+      <label class="af"><span class="lt">Name <span class="req">(required)</span></span><input name="name" autocomplete="name" required aria-describedby="err-name"><span class="err" id="err-name" hidden>Add your name.</span></label>
+      <label class="af"><span class="lt">Organisation</span><input name="org" autocomplete="organization"></label>
+      <label class="af"><span class="lt">Email <span class="req">(required)</span></span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email"><span class="err" id="err-email" hidden>Add a working email address.</span></label>
+      <label class="af"><span class="lt">What are you planning, and when?</span><textarea name="need"></textarea></label>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+      <div><button class="btn af" type="submit">Send to Lyle</button></div>
+      <p class="email">Or email <a href="mailto:lyle.holt@lyleslens.com">lyle.holt@lyleslens.com</a></p>
+    </form>
+  </div></section>
+</main>
+<footer>
+  <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer. His work includes the Canberra Chill, Hockey ACT, Hockey Australia’s Under 21 National Championships and AFL Canberra.</p>
+  <p><a href="/portraits/">Profile portraits</a> · <a href="https://www.instagram.com/lyleslens/">Instagram</a> · Canberra, Ngunnawal Country</p>
+</footer>
+<script>
+  document.getElementById('enquiry').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target, msg = f.querySelector('.form-msg');
+    const bad = [...f.querySelectorAll('[required]')].filter(i => !i.value.trim() || (i.type === 'email' && !/^\S+@\S+\.\S+$/.test(i.value)));
+    f.querySelectorAll('[required]').forEach(i => { const on = bad.includes(i); i.toggleAttribute('aria-invalid', on); const er = document.getElementById(i.getAttribute('aria-describedby')); if (er) er.hidden = !on; });
+    msg.textContent = bad.length ? 'Add your name and a working email, and I’ll get back to you.' : 'Your email app should open with your note ready to send. If it doesn’t, email me at the address below.';
+    if (!bad.length) { const to = (f.querySelector('.email a').getAttribute('href') || '').replace(/^mailto:/, ''); const v = n => (f.querySelector('[name=' + n + ']').value || '').trim(); const subject = 'Enquiry from ' + v('name') + (v('org') ? ', ' + v('org') : ''); const body = v('need') + '\n\n' + v('name') + (v('org') ? '\n' + v('org') : '') + '\n' + v('email'); if (window.gtag) gtag('event', 'form_submit', { link_subject: subject, page_path: location.pathname }); location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); }
+    if (bad.length) bad[0].focus();
+  });
+</script>
+<script src="/motion.js?v=261129a"></script>
 </body>
 </html>

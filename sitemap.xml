@@ -1,63 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lyleslens.com/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-12684712.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-10574376.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-20816027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-17860992.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-15551800.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-21148463.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-18472255.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-21134820.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-8259571.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-21228368.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-11260741.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-21154331.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-16429442.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-18821041.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/port-p1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-16429574.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-18821095.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-16429613.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/port-elite.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-16429696.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-12403789.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-10757272.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-11385911.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-12403501.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-15754451.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/sq-11295808.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/value-u21-dribble.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/lyle-portrait-b.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://lyleslens.com/sports-photography-canberra/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <priority>0.9</priority>
+    <loc>https://lyleslens.com/work/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://lyleslens.com/assets/c/port-afl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/value-u21-dribble.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/game-flag2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/ami-85-Edit2-Edit.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/work-oar-fleet-92.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/evt-100sqn-tulk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/lyle-portrait-b.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://lyleslens.com/portraits/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/hockey-act-athlete-identity/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/afl-canberra-media-day/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/act-gridiron-flag-football/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/cross-sector-deployment/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/100sqn-warbirds-scone/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/evidence/walker-ohp/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lyleslens.com/why-womens-sport/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <priority>0.8</priority>
+    <loc>https://lyleslens.com/services/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://lyleslens.com/assets/c/svc-game-keeper.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/svc-afl-128.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/svc-aeropm-122.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/svc-sunrise-3064.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://lyleslens.com/about/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://lyleslens.com/portraits/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://lyleslens.com/assets/c/port-walker-white.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/port-walker-formats.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lyleslens.com/assets/c/ami-85-Edit2-Edit.jpg</image:loc></image:image>
   </url>
 </urlset>

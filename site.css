@@ -1,0 +1,229 @@
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:100 700;font-display:swap;src:url("/assets/fonts/ibm-plex-sans-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:100 700;font-display:swap;src:url("/assets/fonts/ibm-plex-sans-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+1E00-1EFF,U+2020,U+20A0-20AB}
+:root{
+  --ink:#0C1218;--white:#FFFFFF;--gold:#D4AF37;--brass:#8A691C;
+  --ink-soft:#3D434A;--slate:#5B6068;--mist:#C9D0D6;--mist-dim:#9AA3AB;--line-ink:#6B7580;
+  --ease:cubic-bezier(.16,1,.3,1);--gutter:clamp(1.5rem,4vw,3rem);
+  --peek:7.5rem; /* Direction A (Lyle, 26 Nov): the next section shows this much at the bottom of the first screen */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:5.5rem}
+html,body{overflow-x:clip}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:1.125rem;line-height:1.55;color:var(--ink);background:var(--white);text-rendering:optimizeLegibility}
+::selection{background:var(--gold);color:var(--ink)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.ink :focus-visible,footer :focus-visible{outline-color:var(--gold)}
+img,video,canvas{display:block;max-width:100%}
+.skip{position:absolute;left:1rem;top:-3rem;z-index:40;background:var(--ink);color:var(--white);padding:.5rem .8rem}
+.skip:focus{top:1rem}
+
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:1rem var(--gutter);background:var(--white);border-bottom:1px solid var(--mist)}
+.mark{font-weight:600;font-size:1.125rem;letter-spacing:-.01em;text-decoration:none}
+.mark b{color:var(--brass);font-weight:600}
+.nav ul{display:flex;gap:clamp(1rem,3vw,2.25rem);list-style:none;align-items:center;font-size:1rem}
+.nav ul a{text-decoration:none}
+.nav ul a:not(.btn){display:inline-block;padding:.75rem 0} /* finger-size tap height for Work and About */
+.nav ul a:not(.btn):hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);padding:.7rem 1.15rem;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer;transition:background .2s var(--ease)}
+.btn:hover{background:#e0bf4f}
+
+.display{font-weight:600;letter-spacing:-.035em;line-height:.98;font-size:clamp(2.3rem,4.4vw,4.6rem);text-wrap:balance}
+.big{font-weight:600;letter-spacing:-.03em;line-height:1.04;font-size:clamp(2rem,4vw,3.75rem);text-wrap:balance}
+.lede{font-size:clamp(1.125rem,1.6vw,1.375rem);max-width:40ch;color:var(--ink-soft);margin-top:1.25rem;text-wrap:pretty}
+.fact{font-size:1rem;color:var(--slate);text-wrap:pretty}
+section{padding:clamp(4rem,10vw,8rem) var(--gutter)}
+.ink{background:var(--ink);color:var(--white)}
+.ink .lede{color:var(--mist)}
+.ink .fact{color:var(--mist-dim)}
+.wrap{max-width:1320px;margin:0 auto}
+
+/* hero */
+.hero{min-height:calc(100svh - var(--peek));padding-top:clamp(5.5rem,10vh,7rem);padding-bottom:1rem;display:grid;align-items:center}
+.value-s{padding-top:clamp(2rem,4.5vh,2.75rem)}
+.value-s .value{align-items:start} /* heading at the top, so it is what shows in the peek */
+.work{max-width:1320px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.proof{margin:1.5rem 0 2rem;max-width:44ch;font-size:1.0625rem;color:var(--ink-soft);text-wrap:pretty}
+.names{list-style:none;display:grid;gap:.15rem}
+.names button{all:unset;cursor:pointer;display:block;width:fit-content;position:relative;padding:.28rem .55rem;margin-left:-.55rem;min-height:24px;font-weight:400;letter-spacing:-.025em;line-height:1.12;font-size:clamp(1.25rem,1.9vw,1.8rem);color:var(--slate);transition:color .3s var(--ease)}
+.names button:hover{color:var(--ink)}
+.names button[aria-current="true"]{color:var(--ink);font-weight:600}
+/* AF brackets (Lyle, 26 Nov: "the focus brackets ... I'd love to incorporate that"): four brass corners, like a camera's
+   autofocus box, on the work name in view, on keyboard focus for menu links, buttons and the cube controls, and on the
+   form field being typed in. They lock in once (a short pull-in) and sit still at rest. Gold on ink sections. */
+.af{position:relative}
+.af::after,label.af::after{content:"";position:absolute;inset:-5px -7px;pointer-events:none;--c:var(--brass);--l:11px;--w:2px;
+  background:linear-gradient(var(--c),var(--c)) top left/var(--l) var(--w),linear-gradient(var(--c),var(--c)) top left/var(--w) var(--l),
+    linear-gradient(var(--c),var(--c)) top right/var(--l) var(--w),linear-gradient(var(--c),var(--c)) top right/var(--w) var(--l),
+    linear-gradient(var(--c),var(--c)) bottom left/var(--l) var(--w),linear-gradient(var(--c),var(--c)) bottom left/var(--w) var(--l),
+    linear-gradient(var(--c),var(--c)) bottom right/var(--l) var(--w),linear-gradient(var(--c),var(--c)) bottom right/var(--w) var(--l);
+  background-repeat:no-repeat;opacity:0;transform:scale(1.14);transition:opacity .18s linear,transform .42s var(--ease)}
+.ink .af::after,.ink label.af::after,footer .af::after{--c:var(--gold)}
+.names button.af::after{inset:0}
+.names button[aria-current="true"]::after,.af:focus-visible::after,label.af:focus-within::after{opacity:1;transform:none}
+.af:focus-visible,.names button:focus-visible{outline:none}
+label.af::after{inset:-.6rem -.8rem}
+@media (prefers-reduced-motion:reduce){.af::after{transition:opacity .18s linear;transform:none}}
+
+/* cube: a plain grid until the script turns it into the cube */
+.cube-wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+.face{position:relative;margin:0;overflow:hidden;background:var(--ink);aspect-ratio:1}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s var(--ease)}
+.shot.on{opacity:1}
+.face figcaption{position:absolute;inset:auto 0 0 0;display:grid;gap:.1rem;padding:.55rem .75rem;background:var(--ink);color:var(--white);font-size:1rem;line-height:1.35}
+.face figcaption strong{font-size:1rem;font-weight:600}
+.face figcaption span{color:var(--mist)}
+.face figcaption a{color:var(--gold)}
+.cube-live{display:block}
+.cube-live .cube-stage{--s:min(27vw,350px,calc((100svh - 21rem) / 1.85));width:calc(var(--s) * 1.75);height:calc(var(--s) * 1.85);margin:0 auto;display:grid;place-items:center;perspective:2000px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.cube-live .cube-stage:active{cursor:grabbing}
+.cube-live .cube{position:relative;width:var(--s);height:var(--s);transform-style:preserve-3d;will-change:transform}
+.cube-live .face{position:absolute;inset:0;aspect-ratio:auto;transform:var(--place) translateZ(calc(var(--s) / 2));backface-visibility:hidden}
+.cube-live .face figcaption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
+.cube-bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.4rem 1.25rem;text-align:center;margin-top:.5rem}
+.cube-caption{flex-basis:100%;display:grid;gap:.1rem;min-height:3.2em;font-size:1rem;color:var(--slate)}
+.cube-caption strong{color:var(--ink);font-weight:600;font-size:1.0625rem}
+.face-link{font-size:1rem;font-weight:600}
+.pause{all:unset;cursor:pointer;font-size:1rem;color:var(--slate);text-decoration:underline;text-underline-offset:.2em;min-height:24px}
+.pause:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.hint{text-align:center;margin-top:.35rem}
+.cube-flat{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+
+/* value */
+.value{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.value figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.value figcaption{margin-top:.6rem}
+
+/* services, grouped */
+.services{padding-top:0}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(2rem,4vw,4rem);margin-top:2.5rem}
+.groups h3{font-size:1rem;font-weight:600;color:var(--slate);margin-bottom:1rem}
+.groups ul{list-style:none;display:grid;gap:1.1rem}
+.groups a{display:block;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:clamp(1.375rem,2.2vw,1.875rem);line-height:1.15}
+.groups a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.groups span{display:block;color:var(--slate);font-size:1rem;margin-top:.2rem;text-wrap:pretty}
+
+/* evidence teaser */
+.evidence{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.evidence canvas{width:100%;aspect-ratio:3/2;cursor:crosshair}
+.more{margin-top:1.5rem}
+.more a{color:var(--gold);font-weight:600}
+
+/* lyle */
+.lyle{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.portrait-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.portrait-img figcaption{margin-top:.6rem}
+.creds{list-style:none;margin-top:1.75rem;display:grid;gap:.45rem;color:var(--mist);font-size:1rem}
+.creds li::before{content:"";display:inline-block;width:.45rem;height:.45rem;background:var(--gold);margin-right:.7rem;vertical-align:.12em}
+
+/* talk */
+.talk-s{border-top:1px solid #1f2830}
+.talk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem)}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.35rem;font-size:1rem;color:var(--mist)}
+.req{color:var(--mist-dim);font-size:1rem;margin-left:.25rem}
+.lt{display:block}
+.err{color:#F2A08E;font-size:1rem}
+input,textarea{font:inherit;font-size:1.0625rem;color:var(--white);background:transparent;border:0;border-bottom:1px solid var(--line-ink);padding:.55rem 0;border-radius:0}
+input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-bottom-color:var(--gold)}
+input[aria-invalid]{border-bottom:2px solid #E8806A}
+textarea{min-height:6rem;resize:vertical}
+.form-msg{min-height:1.4em;color:var(--mist);font-size:1rem}
+.email{font-size:1rem;color:var(--mist-dim)}
+.email a{color:var(--gold)}
+footer{padding:2.5rem var(--gutter);background:var(--ink);color:var(--mist-dim);font-size:1rem;border-top:1px solid #1f2830;display:grid;gap:.75rem}
+footer .facts{max-width:70ch;color:var(--mist)}
+footer a{color:var(--white)}
+
+.mock-note{position:fixed;right:1rem;top:5rem;z-index:30;background:var(--gold);color:var(--ink);font-size:.75rem;font-weight:600;padding:.3rem .6rem}
+
+@media (max-width:820px){
+  .work{grid-template-columns:1fr;gap:1.5rem}
+  .hero-copy{display:contents}
+  .hero h1{order:1}.proof{order:2;margin:0}.cube-wrap{order:3}.names{order:4}
+  .cube-live .cube-stage{--s:min(52vw,240px)}
+  .names{gap:0}
+  .names button{font-size:1.25rem;min-height:44px;display:flex;align-items:center}
+  .value,.lyle,.talk,.evidence{grid-template-columns:1fr}
+  .groups{grid-template-columns:1fr}
+  .nav ul li:not(.keep){display:none}
+  .nav ul{gap:.9rem;font-size:1rem}
+  .nav .btn{padding:.7rem .8rem}
+  :root{--peek:0px} /* phones: the cube and the work list run past the fold, which already says there is more */
+}
+
+.hero h1{text-wrap:pretty;max-width:15ch}
+/* type floor (D138, Lyle 25 Nov 2026): body 18px on desktop; read labels 16px; glanced labels and captions 14px */
+/* the origin film */
+@media (min-width:821px){.lyle{grid-template-columns:1.15fr .85fr}} /* 29 Nov: desktop only, so the phone rule above wins */
+.origin video{width:100%;aspect-ratio:16/9;background:#000}
+.origin-controls{display:flex;gap:1.25rem;margin-top:.6rem}
+.origin-controls button,.intro-controls button{all:unset;cursor:pointer;font-size:1rem;color:var(--mist);text-decoration:underline;text-underline-offset:.2em;min-height:24px}
+.origin-controls button:focus-visible,.intro-controls button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.intro{position:fixed;inset:0;z-index:60;background:#000;display:grid;place-items:center;transition:opacity .7s var(--ease)}
+.intro.out{opacity:0}
+.intro video{width:100%;height:100%;object-fit:contain}
+.intro-controls{position:absolute;right:var(--gutter);bottom:2rem;display:flex;gap:1.5rem}
+.intro-controls .i-skip{color:var(--white);font-weight:600}
+@media (min-width:821px){.evidence{grid-template-columns:minmax(0,.7fr) minmax(0,1fr)}}
+.evidence canvas{width:100%;aspect-ratio:4/5;max-height:80svh;object-fit:contain}
+.talk-portrait{margin-top:2rem;max-width:360px}
+.talk-portrait img{width:100%;height:auto}
+
+.recog{margin-top:1rem;max-width:56ch;color:var(--mist);font-size:1rem;text-wrap:pretty}
+.recog a{color:var(--gold)}
+.groups-2{grid-template-columns:repeat(2,1fr)}
+.working{margin-top:2rem;border-top:1px solid #26313b;padding-top:1.25rem}
+.working h3{font-size:1rem;font-weight:600;color:var(--white);margin-bottom:.6rem}
+.working ul{list-style:none;display:grid;gap:.35rem;color:var(--mist);font-size:1rem}
+.working li::before{content:"";display:inline-block;width:.45rem;height:.45rem;background:var(--gold);margin-right:.7rem;vertical-align:.12em}
+@media (max-width:820px){.groups-2{grid-template-columns:1fr}}
+.intro{cursor:pointer}
+.intro-controls{bottom:2.5rem;gap:1rem}
+.intro-controls button{font-size:1.0625rem;padding:.65rem 1.1rem;border:1px solid rgba(255,255,255,.55);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.intro-controls .i-skip{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+.intro[hidden]{display:none}
+.intro.out{pointer-events:none}
+
+/* AF brackets: keep the bracket's anchor on controls that reset their own styles (all:unset) */
+.af{position:relative}
+label.af input:focus-visible,label.af textarea:focus-visible{outline:none}
+/* short laptop screens: scale the first screen's type with height so the peek still shows (Direction A) */
+@media (min-width:821px) and (max-height:880px){
+  .hero .display{font-size:clamp(2.2rem,6.6vh,4.6rem)}
+  .proof{margin:1rem 0 1.1rem}
+  .names button{font-size:clamp(1.05rem,2.9vh,1.8rem);padding:.2rem .55rem}
+}
+/* 27 Nov 2026, Lyle: headings in Lora (design system: Lora headings over Plex body, D140). Numbers and labels stay Plex. */
+@font-face{font-family:"Lora";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/lora-600.v1.woff2") format("woff2")}
+h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;letter-spacing:-.005em}
+h1.display,h2.display,h1.big,h2.big,.display,.big{letter-spacing:-.012em;line-height:1.08}
+/* 27 Nov 2026 phone pass: "What I do" follows the ink band, so it needs its own space above the heading (was 0 and sat on the band's edge). */
+.ink + .services{padding-top:clamp(3.5rem,9vw,6rem)}
+/* 29 Nov 2026: four nav items on phones. Logo on its own row, links and button below. */
+.mark,.nav .btn{white-space:nowrap}
+@media (max-width:440px){
+  .nav{flex-wrap:wrap;row-gap:.35rem;padding-top:.6rem;padding-bottom:.6rem}
+  .nav ul{width:100%;justify-content:space-between}
+  .nav ul a:not(.btn){padding:.6rem 0}
+  main{padding-top:2.75rem}
+}
+/* 29 Nov 2026: Pause/Play under autoplaying loops (motion.js) */
+.loop-ctl{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;margin-top:.35rem;font-size:1rem;font-weight:600;text-decoration:underline;text-underline-offset:.2em;color:inherit}
+.ink .loop-ctl{color:var(--mist)}
+.loop-ctl:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* 29 Nov 2026: one taxonomy, Services' five, in "What I do" */
+.groups-5{grid-template-columns:1fr}
+.groups-5 ul{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem clamp(2rem,4vw,4rem)}
+/* 29 Nov 2026: the hero cube settles flat and large on each service in turn (cube.js) */
+.cube-live .cube{transition:scale .9s cubic-bezier(.16,1,.3,1)}
+.cube-live .cube-stage.settled .cube{scale:1.4}
+.cube-flat .face[data-key="documentary"]{display:none}
+@media (prefers-reduced-motion:reduce){.cube-live .cube{transition:none}}
+/* 29 Nov fixes: one closing section everywhere; measure and form width */
+footer .facts{max-width:68ch}
+#enquiry{max-width:34rem}
+/* 29 Nov sweep: tap targets for standalone links, no one-word last lines */
+p,li,figcaption,blockquote{text-wrap:pretty}
+.see a,.email a,footer a{display:inline-block;padding-block:.2rem}
