@@ -235,3 +235,6 @@ p,li,figcaption,blockquote{text-wrap:pretty}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .cf-turnstile{min-height:65px}
 button[disabled]{opacity:.6;cursor:wait}
+/* 30 Nov 2026: the homepage heading now names who it's for, so it runs longer; set it smaller so the five services stay on the first screen */
+.hero .display{font-size:clamp(2rem,3.4vw,3.5rem);max-width:20ch}
+@media (min-width:821px) and (max-height:880px){.hero .display{font-size:clamp(1.9rem,5vh,3.5rem)}}
