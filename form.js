@@ -1,8 +1,8 @@
 // Enquiry form (D134, 29 Nov 2026). Posts to the Google Apps Script handler in Lyle's account.
 // Until ENDPOINT is set, it falls back to opening an addressed email (the 29 Nov stopgap).
 (() => {
-  const ENDPOINT = '';  // Apps Script web app URL, ends in /exec
-  const SITEKEY = '';   // Cloudflare Turnstile site key for lyleslens.com
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbw20Hl_Ss-pG53G7ym9mr_HhFUwuFX2gNy2VDzZlSoCdrl_5NZv4LVJZljqmVZSNmEu/exec';  // Apps Script web app URL, ends in /exec
+  const SITEKEY = '0x4AAAAAAGZdPUXK6gHET4H9';   // Cloudflare Turnstile site key for lyleslens.com
 
   const f = document.getElementById('enquiry');
   if (!f) return;
@@ -41,10 +41,12 @@
       return;
     }
 
+    const token = (window.turnstile && window.turnstile.getResponse()) || val('cf-turnstile-response');
+    if (!token) { msg.textContent = 'Tick “Verify you are human” above, then send again.'; return; }
     const data = new URLSearchParams({
       name: val('name'), org: val('org'), email: val('email'), services: services(), when: val('when'), need: val('need'),
       website: val('website'), started: String(started), page: location.pathname,
-      'cf-turnstile-response': val('cf-turnstile-response')
+      'cf-turnstile-response': token
     });
     btn.disabled = true; msg.textContent = 'Sending…';
     try {
