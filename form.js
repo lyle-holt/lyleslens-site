@@ -29,9 +29,9 @@
       const on = bad.includes(i); i.toggleAttribute('aria-invalid', on);
       const er = document.getElementById(i.getAttribute('aria-describedby')); if (er) er.hidden = !on;
     });
-    if (bad.length) { msg.textContent = 'Add your name, organisation and a working email, and I’ll get back to you.'; bad[0].focus(); return; }
+    if (bad.length) { msg.textContent = 'Fill in the fields marked required, and I’ll get back to you.'; bad[0].focus(); return; }
 
-    const subject = 'Enquiry from ' + val('name') + ', ' + val('org');
+    const subject = 'Enquiry from ' + val('name') + (val('org') ? ', ' + val('org') : '');
     if (!ENDPOINT) {
       const to = (f.querySelector('.email a').getAttribute('href') || '').replace(/^mailto:/, '');
       const body = val('need') + '\n\n' + (services() ? 'Services: ' + services() + '\n' : '') + (val('when') ? 'When: ' + val('when') + '\n' : '') + '\n' + val('name') + '\n' + val('org') + '\n' + val('email');

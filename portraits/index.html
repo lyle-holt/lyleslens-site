@@ -111,9 +111,10 @@
     </div>
     <form id="enquiry" novalidate>
       <label class="af"><span class="lt">Name <span class="req">(required)</span></span><input name="name" autocomplete="name" required aria-describedby="err-name"><span class="err" id="err-name" hidden>Add your name.</span></label>
-      <label class="af"><span class="lt">Organisation <span class="req">(required)</span></span><input name="org" autocomplete="organization" required aria-describedby="err-org"><span class="err" id="err-org" hidden>Add your organisation.</span></label>
+      <label class="af"><span class="lt">Organisation (if any)</span><input name="org" autocomplete="organization"></label>
       <label class="af"><span class="lt">Email <span class="req">(required)</span></span><input name="email" type="email" autocomplete="email" required aria-describedby="err-email"><span class="err" id="err-email" hidden>Add a working email address.</span></label>
       <fieldset class="svc-pick"><legend>What do you need?</legend>
+        <label><input type="checkbox" name="service" value="Profile portraits"> Profile portraits</label>
         <label><input type="checkbox" name="service" value="Game days"> Game days</label>
         <label><input type="checkbox" name="service" value="Team portraits and media days"> Team portraits and media days</label>
         <label><input type="checkbox" name="service" value="Events"> Events</label>
@@ -130,7 +131,7 @@
   </div></section>
 </main>
 <footer>
-  <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer. His work includes the Canberra Chill, Hockey ACT, Hockey Australia’s Under 21 National Championships and AFL Canberra.</p>
+  <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer.</p>
   <p><a href="/portraits/">Profile portraits</a> · <a href="https://www.instagram.com/lyleslens/">Instagram</a> · Canberra, Ngunnawal Country</p>
 </footer>
 <script>
@@ -142,6 +143,6 @@
   lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 </script>
-<script src="/form.js?v=261129a" defer></script>
+<script src="/form.js?v=261130a" defer></script>
 </body>
 </html>
