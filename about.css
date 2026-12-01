@@ -45,3 +45,11 @@
 }
 .ink.a-sec .body a{color:var(--gold)}
 .lists a{color:var(--ink)}
+
+/* About line and the early-arrival frame (2 Dec 2026) */
+.a-head .lede.plan{margin-top:.9rem;color:var(--ink)}
+.a-sec .body figure.early{margin:clamp(1.75rem,3.5vw,2.5rem) 0 0}
+.a-sec .body figure.early img{display:block;width:100%;height:auto}
+.a-sec .body figure.early figcaption{margin-top:.6rem;font-size:1rem}
+.a-sec .body figure.early strong{display:block;font-weight:600}
+.a-sec .body figure.early span{display:block;color:var(--ink-soft)}
