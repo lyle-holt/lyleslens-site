@@ -238,3 +238,30 @@ button[disabled]{opacity:.6;cursor:wait}
 /* 30 Nov 2026: the homepage heading now names who it's for, so it runs longer; set it smaller so the five services stay on the first screen */
 .hero .display{font-size:clamp(2rem,3.4vw,3.5rem);max-width:20ch}
 @media (min-width:821px) and (max-height:880px){.hero .display{font-size:clamp(1.9rem,5vh,3.5rem)}}
+/* 17 Dec 2026, Lyle chose direction B: the homepage opens on one large frame with the heading and the national-championship proof beside it; the cube moves to the second section */
+.lead{padding:calc(4.6rem + clamp(.75rem,2vw,1.5rem)) var(--gutter) 0}
+.lead-in{max-width:1480px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:center}
+.lead-frame{margin:0}
+.lead-frame img{display:block;width:100%;height:clamp(480px,calc(100svh - var(--peek) - 8.5rem),900px);object-fit:cover;object-position:30% 50%;background:var(--ink)}
+.lead-frame figcaption{margin-top:.6rem;font-size:1rem;color:var(--slate)}
+.lead-copy{display:grid;gap:1.75rem}
+.lead .display{font-size:clamp(2.4rem,4.2vw,3.9rem);max-width:15ch}
+.lead-line{font-size:clamp(1.125rem,1.5vw,1.3rem);color:var(--ink-soft);max-width:42ch;margin-top:-.75rem}
+.lead-proof{border-top:2px solid var(--ink);padding-top:1rem}
+.lead-proof-h{font-weight:600;font-size:1.0625rem}
+.lead-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin:.75rem 0 .6rem}
+.lead-stats b{display:block;font-size:clamp(2.75rem,4.6vw,4.75rem);line-height:.9;font-weight:600;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.lead-stats span{display:block;margin-top:.4rem;font-weight:600;font-size:1.0625rem}
+.lead-proof-f{font-size:clamp(1.125rem,1.4vw,1.3rem);font-weight:600;color:var(--ink)}
+#work.hero{min-height:0;padding-top:clamp(1.5rem,3vw,2.5rem)}
+@media (min-width:821px){#work .work{align-items:start}}
+#work .hero-copy .display{font-size:clamp(2rem,3.4vw,3.5rem);max-width:14ch;margin-bottom:1.25rem}
+@media (max-width:820px){
+  .lead{padding-top:4.5rem}
+  .lead-in{grid-template-columns:1fr;gap:1.25rem}
+  .lead-frame img{height:36svh;min-height:240px}
+  .lead-copy{gap:1.25rem}
+  .lead-line{margin-top:-.5rem}
+  .lead-stats{gap:1rem}
+  .hero h2{order:1}
+}
