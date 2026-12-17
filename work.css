@@ -268,3 +268,5 @@
 .netball .links{list-style:none;font-size:1.125rem}
 .netball .links a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px;text-underline-offset:.25em}
 @media (max-width:820px){.netball{grid-template-columns:1fr;row-gap:1.25rem}}
+.netball .job-quote{margin-top:1.5rem;border-left-color:var(--brass)}
+.netball .job-quote p{font-size:clamp(1.25rem,2vw,1.5rem);color:var(--ink);max-width:34ch}
