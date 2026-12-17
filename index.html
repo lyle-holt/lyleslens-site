@@ -37,147 +37,122 @@
     });
   }, true);
 </script>
-</head>
+<style>
+.eye{padding-top:clamp(2.5rem,5vw,4rem);padding-bottom:clamp(3.5rem,7vw,6rem)}.eye-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(1rem,5vw,5rem);align-items:start}.eye .lede{max-width:52ch}.eye-g{display:grid;grid-template-columns:minmax(0,2.06fr) minmax(0,1fr);gap:clamp(.75rem,1.4vw,1.25rem);margin-top:2.25rem;align-items:start}.eye-g figure{margin:0}.eye-g .b{grid-row:span 2}.eye-g img{width:100%;height:auto;display:block}.eye-g figcaption{margin-top:.6rem;font-size:1rem;line-height:1.45;color:var(--slate)}
+#work{padding-bottom:clamp(3rem,6vw,5rem)}
+.films .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.5vw,2.25rem);margin-top:2.25rem;max-width:1080px}.films figure{margin:0}.films figcaption{color:var(--mist);margin-top:.7rem;font-size:1rem;line-height:1.45}.films figcaption b{display:block;color:var(--white);font-size:1.125rem}
+.film{position:relative;background:#000}.film video{width:100%;height:auto;display:block}.film button{position:absolute;inset:0;width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:flex-end;padding:1rem}.film button span{display:inline-flex;gap:.6rem;align-items:center;background:var(--gold);color:var(--ink);font:600 1.0625rem/1 "IBM Plex Sans",sans-serif;padding:.85rem 1.1rem;min-height:44px}.film button svg{width:.9rem;height:.9rem;fill:currentColor}.film button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.film.on button{display:none}
+@media (max-width:820px){.eye-h,.eye-g{grid-template-columns:1fr}.films .trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--gutter)*-1);padding-right:var(--gutter)}.films .trio figure{flex:0 0 66vw;scroll-snap-align:start}}
+</style><style>
+.films .trio{max-width:none}@media (min-width:821px){#who .groups-5 ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.films{margin-top:clamp(2rem,4vw,3.5rem)}.chk{font-size:1rem;line-height:1.5;color:var(--ink-soft);max-width:46ch;margin:0}
+.spw{display:grid;grid-template-columns:minmax(0,1365fr) minmax(0,1890fr);gap:2rem clamp(.75rem,1.6vw,1.5rem);margin-top:2rem}.spw figure{margin:0}.spw img{display:block;width:100%;height:auto}.spw figcaption{margin-top:.6rem;font-size:1rem;line-height:1.45;color:var(--slate)}
+.spg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem clamp(.75rem,1.6vw,1.5rem);margin-top:2rem}.spg figure,.pp figure{margin:0}.spg img{display:block;width:100%;height:auto}.spg figcaption,.pp figcaption{margin-top:.6rem;font-size:1rem;line-height:1.45;color:var(--slate)}
+.pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem clamp(1.25rem,3vw,3rem);margin-top:2.75rem}.sun{margin-top:2.25rem}.sun figure{margin:0;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,3rem);align-items:end}.sun img,.sun video{width:100%;height:auto;display:block}.sun video{aspect-ratio:16/9;background:#0C1218}.sun.tw{margin-top:2.75rem}#eye figcaption p{font-size:1.125rem;line-height:1.5;color:var(--ink);margin:0 0 .5rem}#eye .sun figcaption p{font-size:1.25rem}#eye figcaption span{display:block;font-size:1rem;line-height:1.45;color:var(--slate)}.pp img{width:100%;height:auto;display:block}#eye .lede{max-width:60ch;margin-top:1rem}
+.say{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem clamp(1.5rem,4vw,4rem);margin-top:3rem;border-top:1px solid #c9ced3;padding-top:2rem}.say blockquote{margin:0}.say p{font:600 clamp(1.2rem,1.7vw,1.5rem)/1.4 Lora,serif;margin:0;max-width:34ch}.say .by{font:400 1rem/1.45 "IBM Plex Sans",sans-serif;margin-top:.8rem;color:var(--slate)}
+@media (max-width:820px){.spg{grid-template-columns:repeat(2,minmax(0,1fr))}.pp,.say,.spw,.sun figure{grid-template-columns:1fr}}
+</style><style>
+/* one spacing rhythm; every section starts on the same left edge */
+main{--sp:clamp(2rem,4vw,3.5rem)}main>section.eye,main>section.services,main>section.hero#work{padding-top:var(--sp);padding-bottom:var(--sp)}main>section.ink{padding-top:clamp(3rem,5.5vw,5rem);padding-bottom:clamp(3rem,5.5vw,5rem);margin-top:var(--sp)}main>.ink+.ink{margin-top:0;padding-top:clamp(2.5rem,4vw,3.5rem)}main>.ink#about{padding-bottom:clamp(2.5rem,4vw,3.5rem)}main>.ink+section:not(.ink){padding-top:clamp(3rem,5.5vw,5rem)}
+.lead{padding-bottom:var(--sp)}.lead-in{max-width:1320px}.lead-copy{gap:1.5rem}.lead-line{margin-top:0}.lead-frame figcaption b{color:var(--ink);font-weight:600}
+#work .hero-copy .display{font-size:clamp(2rem,4vw,3.75rem)}
+.lstory{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.25rem clamp(1.5rem,4vw,4rem);align-items:start}.lstory p{font-size:clamp(1.125rem,1.5vw,1.3rem);line-height:1.55;max-width:60ch;color:var(--ink-soft)}.lstory p+p{margin-top:1rem}.lpair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem clamp(.75rem,1.6vw,1.5rem);margin-top:2.25rem}.lpair figure{margin:0}.lpair img{display:block;width:100%;height:auto}.lpair figcaption{margin-top:.6rem;font-size:1rem;color:var(--slate)}
+main>.ink.band{margin-top:0;padding-top:clamp(1.75rem,2.6vw,2.5rem);padding-bottom:clamp(1.75rem,2.6vw,2.5rem)}.brow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1rem clamp(1.5rem,3vw,3rem);align-items:start}.brow+.brow{margin-top:1.75rem;padding-top:1.75rem;border-top:1px solid #2a3540}.brow h2{font:600 clamp(1.375rem,1.8vw,1.6rem)/1.2 Lora,serif;letter-spacing:0;color:var(--gold);text-wrap:balance;max-width:14ch}.brow dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem clamp(1.25rem,2.5vw,2.5rem)}.brow dt{font-weight:600;font-size:1.25rem;line-height:1.3;color:var(--white)}.brow dd{margin:.2rem 0 0;font-size:1.125rem;line-height:1.45;color:var(--mist)}
+#uses h2{max-width:none}.us-r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:1.25rem clamp(1.5rem,4vw,4rem);align-items:start;margin-top:2.25rem}.us-r+.us-r{margin-top:2.75rem}.us-afl{margin-top:2.75rem}.us-t h3{font:600 clamp(1.375rem,1.8vw,1.6rem)/1.25 Lora,serif;color:var(--ink);text-wrap:balance}.us-t p{margin-top:.75rem;font-size:1.125rem;line-height:1.55;color:var(--ink-soft);max-width:44ch}.us-p{display:flex;gap:clamp(.6rem,1.4vw,1.25rem);align-items:flex-start}.us-p figure{margin:0;flex:1 1 0;min-width:0}.us-p .p45{flex-grow:.8}.us-p .p32{flex-grow:1.5}.us-p .p43{flex-grow:1.3333}.sc-u{margin-top:2.25rem}.us-p .plan{flex-grow:1.4127}.us-p .a4{flex-grow:.7075}.us-p a{display:block}.us-p img{display:block;width:100%;height:auto}.us-p .a4 img{box-shadow:0 0 0 1px #dfe3e7}.us-p figcaption{margin-top:.55rem;font-size:1rem;line-height:1.4;color:var(--slate)}
+@media (max-width:820px){.us-r{grid-template-columns:1fr}.us-p{flex-wrap:wrap;gap:1.25rem .75rem}.us-p .p32,.us-p .plan,.us-p .p43{flex:1 0 100%}.sc-u .a4,.sc-u .p45{flex:1 1 calc(50% - .75rem)}}
+.us-t p+p{margin-top:.6rem}.sc-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:1rem clamp(1.5rem,4vw,4rem);align-items:start}.sc-h p{font-size:clamp(1.125rem,1.5vw,1.3rem);line-height:1.55;max-width:56ch;color:var(--ink-soft)}.sc-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem clamp(.75rem,1.6vw,1.5rem);margin-top:2.25rem}.sc-g figure{margin:0}.sc-g img{display:block;width:100%;height:auto}.sc-g figcaption{margin-top:.55rem;font-size:1rem;line-height:1.4;color:var(--slate)}
+@media (max-width:820px){.sc-h{grid-template-columns:1fr}.sc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem .75rem}}
+.md{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);grid-template-areas:"f t" "f p";grid-template-rows:auto 1fr;gap:2rem clamp(1.5rem,4vw,4rem)}.md-t{grid-area:t}.md-t p{margin-top:1rem;font-size:clamp(1.125rem,1.5vw,1.3rem);line-height:1.55;max-width:52ch;color:var(--ink-soft)}.md-f{grid-area:f;margin:0}.md-f .film{aspect-ratio:4/5}.md-p{grid-area:p;align-self:end;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.md-p img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 0}
+.sun figure,#eye .sun figure{align-items:center}.sun .film{aspect-ratio:16/9}.spx{display:grid;gap:2rem;margin-top:2rem}.spx>div{display:grid;gap:clamp(.75rem,1.6vw,1.5rem)}.spx .r1{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr)}.spx .r2{grid-template-columns:minmax(0,1.0833fr) minmax(0,.8fr)}.spx figure{margin:0}.spx img{display:block;width:100%;height:auto}.spx figcaption{margin-top:.6rem;font-size:1rem;line-height:1.45;color:var(--slate)}
+.us-afl{grid-template-columns:1fr}
+@media (min-width:1101px){.us-plan{grid-template-areas:"t p" "c p";grid-template-rows:auto 1fr}.us-plan .us-t{grid-area:t}.us-plan .us-p{grid-area:p}.us-plan .us-c{grid-area:c;align-self:end;padding-right:2rem}}
+@media (max-width:1100px){.us-r{grid-template-columns:1fr}.us-c{max-width:26rem}}
+.sc-s{margin-top:2.25rem}.us-p .ip{flex-grow:2.1496}.sc-s figcaption a{display:inline;color:#8A691C;text-decoration:underline;text-underline-offset:.18em}@media (max-width:820px){.us-p .ip{flex:1 0 100%}}
+.sc-s .ip>a{box-sizing:border-box;padding:14px;border:1px solid #dfe3e7;background:#fff}
+@media (min-width:821px){.sc-s .ip{flex:2.1496 1 0}.sc-s .p32{flex:1.5 1 24px}}
+@media (min-width:821px) and (max-width:1100px){.sc-u{flex-wrap:wrap}.sc-u .p43{flex:1 0 100%}}
+@media (max-width:820px){.us-afl .us-p figure:first-child{flex:1 0 100%}.us-c .a4{flex:1 1 calc(50% - .75rem)}}
+@media (min-width:821px){.nav,footer{padding-inline:max(var(--gutter),calc((100% - 1320px)/2))}}
+.working ul{font-size:1.125rem;line-height:1.5;gap:.7rem}.working li{display:grid;grid-template-columns:.45rem minmax(0,1fr);gap:.8rem}.working li::before{margin:.55em 0 0}
+@media (min-width:821px){.sun.flip figure{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}.sun.flip figure .film{order:2}}
+@media (max-width:820px){.lstory,.lpair,.brow{grid-template-columns:1fr}.brow h2{max-width:none}.brow dl{grid-template-columns:1fr;gap:.7rem}.brow dl>div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.75rem;align-items:baseline}.brow dt,.brow dd{font-size:1.0625rem;margin:0}.md{grid-template-columns:1fr;grid-template-areas:"t" "f" "p";gap:1.5rem}.spx>div{display:contents}.spx{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem .75rem}.spx figure{grid-column:1/-1}.spx figure.t{grid-column:auto}.spx .r1 .t{order:2}.spx .r2 .t{order:3}
+.origin-controls button,.cube-bar a,.cube-bar .pause,.groups a,.svc-pick label,footer a,.email a,.nav li a{min-height:44px;display:inline-flex;align-items:center}.origin-controls button{min-width:44px}.nav .mark{display:block;line-height:44px}.groups a{display:flex}.svc-pick label{display:flex}.groups span{margin-top:0}}
+</style></head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="nav"><a class="mark af" href="#">Lyle’s <b>Lens</b></a>
   <ul><li class="keep"><a class="af" href="/work/">Work</a></li><li class="keep"><a class="af" href="/services/">Services</a></li><li class="keep"><a class="af" href="/about/">About</a></li><li class="keep"><a class="btn af" href="#talk">Talk to Lyle</a></li></ul></header>
-<div class="intro" id="intro" hidden>
-  <video muted playsinline preload="auto" src="/assets/ll-origin.mp4?v=261126b" poster="/assets/ll-origin-poster.jpg?v=261126b"></video>
-  <div class="intro-controls"><button type="button" class="i-sound" aria-pressed="false">Sound on</button><button type="button" class="i-skip">Skip</button></div>
-</div>
 <main id="main">
   <section class="lead" aria-labelledby="lead-h"><div class="lead-in">
-    <figure class="lead-frame"><img src="/assets/c/chill-fire-4.jpg" alt="Keeper Alyssa Smith lies flat to block as an Adelaide Fire attacker reaches in" width="1600" height="1066" fetchpriority="high" decoding="async"><figcaption>Alyssa Smith, Canberra Chill v Adelaide Fire, Hockey One, October 2026</figcaption></figure>
+    <figure class="lead-frame"><img src="/assets/c/chill-fire-4.jpg" alt="Keeper Alyssa Smith lies flat to block as an Adelaide Fire attacker reaches in" width="1600" height="1066" fetchpriority="high" decoding="async"><figcaption><b>Alyssa Found the Light.</b> Alyssa Smith, Canberra Chill v Adelaide Fire, Hockey One, October 2026</figcaption></figure>
     <div class="lead-copy">
-      <h1 class="display" id="lead-h">Canberra sports photographer and videographer</h1>
-      <p class="lead-line">I plan coverage around the deadlines of clubs, leagues and national competitions, whether that’s photos to post during play, the full edited set the next day or highlights the same night.</p>
-      <div class="lead-proof">
-        <p class="lead-proof-h">Hockey ACT, 2026 Under 21 National Championships</p>
-        <div class="lead-stats"><div><b>12</b><span>matches</span></div><div><b>6</b><span>shoot days</span></div><div><b>398</b><span>edited photos</span></div></div>
-        <p class="lead-proof-f">Each day’s set ahead of the agreed deadline.</p>
-      </div>
-    </div>
-  </div></section>
-  <section class="hero" id="work"><div class="work">
-    <div class="hero-copy">
-      <h2 class="display">Five ways I cover a competition</h2>
-            <ul class="names" aria-label="The work">
-        <li><button type="button" class="af" data-key="game" aria-controls="face-game">Game days</button></li>
-        <li><button type="button" class="af" data-key="portraits" aria-controls="face-portraits">Team portraits and media days</button></li>
-        <li><button type="button" class="af" data-key="events" aria-controls="face-events">Events</button></li>
-        <li><button type="button" class="af" data-key="video" aria-controls="face-video">Video</button></li>
-        <li><button type="button" class="af" data-key="aerial" aria-controls="face-aerial">Drone</button></li>
-      </ul>
-    </div>
-    <div class="cube-wrap" id="cube" role="group" aria-label="The work, five services">
-  <figure class="face" data-key="game" id="face-game">
-    <img class="shot on" src="/assets/c/sq-10574376.jpg" alt="Hockey ACT senior grand finals, 2024" data-cap="Hockey ACT senior grand finals, 2024" loading="eager" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-12684712.jpg" alt="Hockey ACT, Livin for Hockey Chill Challenge, 2025" data-cap="Hockey ACT, Livin for Hockey Chill Challenge, 2025" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-20816027.jpg" alt="Canberra Chill v Adelaide Fire, 2026" data-cap="Canberra Chill v Adelaide Fire, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-17860992.jpg" alt="Under 21 National Championships, Canberra, 2026" data-cap="Under 21 National Championships, Canberra, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-15551800.jpg" alt="Canberra Chill v Tassie Tigers, 2025" data-cap="Canberra Chill v Tassie Tigers, 2025" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-21148463.jpg" alt="Canberra Chill men, sunset training, 2026" data-cap="Canberra Chill men, sunset training, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-18472255.jpg" alt="AFL Canberra community grand final, 2024" data-cap="AFL Canberra community grand final, 2024" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-21134820.jpg" alt="Canberra Chill women, sunrise training, 2026" data-cap="Canberra Chill women, sunrise training, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-8259571.jpg" alt="American Football ACT flag football, 2024" data-cap="American Football ACT flag football, 2024" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-21228368.jpg" alt="Canberra Chill training, 2026" data-cap="Canberra Chill training, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-11260741.jpg" alt="Baseball Canberra, Indians at Rebels, 2024" data-cap="Baseball Canberra, Indians at Rebels, 2024" loading="lazy" decoding="async" width="900" height="900">
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V012-poster.jpg" data-src="/assets/vid-sq-V012.mp4" data-cap="Canberra Chill women, last game of 2026" aria-label="Canberra Chill women, last game of 2026"></video>
-    <figcaption><strong>Game days</strong> <span>Hockey ACT senior grand finals, 2024</span> <a href="/services/#game-days">More about this service</a></figcaption>
-  </figure>
-  <figure class="face" data-key="portraits" id="face-portraits">
-    <img class="shot on" src="/assets/c/sq-16429442.jpg" alt="AFL Canberra media day, 2026" data-cap="AFL Canberra media day, 2026" loading="eager" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-18821041.jpg" alt="100 Squadron RAAF, Warbirds Over Scone, 2026" data-cap="100 Squadron RAAF, Warbirds Over Scone, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-elite-G070.jpg" alt="Athlete identity series, 2026" data-cap="Athlete identity series, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-16429574.jpg" alt="AFL Canberra media day, 2026" data-cap="AFL Canberra media day, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-18821095.jpg" alt="100 Squadron RAAF, Warbirds Over Scone, 2026" data-cap="100 Squadron RAAF, Warbirds Over Scone, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-16429613.jpg" alt="AFL Canberra media day, 2026" data-cap="AFL Canberra media day, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-elite-A114.jpg" alt="Athlete identity series, 2026" data-cap="Athlete identity series, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-16429696.jpg" alt="AFL Canberra media day, 2026" data-cap="AFL Canberra media day, 2026" loading="lazy" decoding="async" width="900" height="900">
-    <figcaption><strong>Team portraits and media days</strong> <span>AFL Canberra media day, 2026</span> <a href="/services/#media-days">More about this service</a></figcaption>
-  </figure>
-  <figure class="face" data-key="documentary" id="face-documentary">
-    <img class="shot on" src="/assets/c/sq-logo.jpg" alt="Lyle’s Lens logo" data-cap="Photo and video for sports organisations, Canberra" loading="eager" decoding="async" width="900" height="900">
-    <figcaption><strong>Lyle’s Lens</strong> <span>Photo and video for sports organisations, Canberra</span> <a href="/services/">All services</a></figcaption>
-  </figure>
-  <figure class="face" data-key="events" id="face-events">
-    <img class="shot on" src="/assets/c/sq-12403789.jpg" alt="Invictus Australia, Defence Community Sport Expo, 2025" data-cap="Invictus Australia, Defence Community Sport Expo, 2025" loading="eager" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-10757272.jpg" alt="Hockey ACT Brophy McKay Awards Night, 2024" data-cap="Hockey ACT Brophy McKay Awards Night, 2024" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-11385911.jpg" alt="DISC Gala and Auction, Canberra, 2024" data-cap="DISC Gala and Auction, Canberra, 2024" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-12403501.jpg" alt="Invictus Australia, Defence Community Sport Expo, 2025" data-cap="Invictus Australia, Defence Community Sport Expo, 2025" loading="lazy" decoding="async" width="900" height="900">
-    <img class="shot" src="/assets/c/sq-15754451.jpg" alt="Company Christmas party, Canberra, 2025" data-cap="Company Christmas party, Canberra, 2025" loading="lazy" decoding="async" width="900" height="900">
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V068-poster.jpg" data-src="/assets/vid-sq-V068.mp4" data-cap="AFL Canberra media day, behind the scenes, 2026" aria-label="AFL Canberra media day, behind the scenes, 2026"></video>
-    <figcaption><strong>Events</strong> <span>Invictus Australia, Defence Community Sport Expo, 2025</span> <a href="/services/#events">More about this service</a></figcaption>
-  </figure>
-  <figure class="face" data-key="video" id="face-video">
-    <video class="shot on" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V076-poster.jpg" data-src="/assets/vid-sq-V076.mp4" data-cap="Inside the Canberra Chill huddle, 2026" aria-label="Inside the Canberra Chill huddle, 2026"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V060-poster.jpg" data-src="/assets/vid-sq-V060.mp4" data-cap="Canberra Chill women, sunrise training, 2026" aria-label="Canberra Chill women, sunrise training, 2026"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V077-poster.jpg" data-src="/assets/vid-sq-V077.mp4" data-cap="Canberra Chill keeper&#x27;s-eye view, 2026" aria-label="Canberra Chill keeper&#x27;s-eye view, 2026"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V062-poster.jpg" data-src="/assets/vid-sq-V062.mp4" data-cap="Canberra Chill women, sunrise training, 2026" aria-label="Canberra Chill women, sunrise training, 2026"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V043-poster.jpg" data-src="/assets/vid-sq-V043.mp4" data-cap="Canberra Chill training, 2026" aria-label="Canberra Chill training, 2026"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V028-poster.jpg" data-src="/assets/vid-sq-V028.mp4" data-cap="Canberra Chill women&#x27;s huddle, from overhead on a 3 metre pole camera, 2025" aria-label="Canberra Chill women&#x27;s huddle, from overhead on a 3 metre pole camera, 2025"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V072-poster.jpg" data-src="/assets/vid-sq-V072.mp4" data-cap="Fleet Helicopters, Armidale, 2025" aria-label="Fleet Helicopters, Armidale, 2025"></video>
-    <figcaption><strong>Video</strong> <span>Inside the Canberra Chill huddle, 2026</span> <a href="/services/#video">More about this service</a></figcaption>
-  </figure>
-  <figure class="face" data-key="aerial" id="face-aerial">
-    <img class="shot on" src="/assets/c/sq-11295808.jpg" alt="Baseball Canberra diamond, from the air, 2024" data-cap="Baseball Canberra diamond, from the air, 2024" loading="eager" decoding="async" width="900" height="900">
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V044-poster.jpg" data-src="/assets/vid-sq-V044.mp4" data-cap="Harvest, Canterbury NZ, 2025" aria-label="Harvest, Canterbury NZ, 2025"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-V054-poster.jpg" data-src="/assets/vid-sq-V054.mp4" data-cap="Bangalay Villas, Shoalhaven Heads, 2025" aria-label="Bangalay Villas, Shoalhaven Heads, 2025"></video>
-    <video class="shot" muted loop playsinline preload="none" poster="/assets/c/vid-sq-inv-arrows-poster.jpg" data-src="/assets/vid-sq-inv-arrows.mp4" data-cap="Invictus Australia expo, behind the targets, 2025" aria-label="Invictus Australia expo, behind the targets, 2025"></video>
-    <figcaption><strong>Drone</strong> <span>Baseball Canberra diamond, from the air, 2024</span> <a href="/services/#drone">More about this service</a></figcaption>
-  </figure>
+      <h1 class="display" id="lead-h">I’m Lyle Holt, a&nbsp;Canberra sports photographer and videographer</h1>
+      <p class="lead-line">I photograph and film game days, media days and events for clubs, leagues and national competitions, including Hockey ACT, AFL Canberra and Invictus Australia.</p>
+      
+      
     </div>
   </div></section>
 
-  <section class="value-s ink" id="coverage"><div class="wrap value">
-    <div>
-      <h2 class="big">Coverage your media team can use all week.</h2>
-      <p class="lede">For Invictus Australia’s Defence Community Sport Expo, I delivered all 152 edited photos three days ahead of the brief, plus 15 aerial clips the same day.</p>
-    </div>
-    <figure><img src="/assets/value-invictus-529.jpg" alt="A veteran in a Team Veteran shirt plays pickleball at the Invictus Australia expo, with wheelchair sport behind him" loading="lazy" width="1600" height="1066">
-    <figcaption class="fact">Invictus Australia, Defence Community Sport Expo, Tuggeranong, March 2025</figcaption></figure>
-  </div></section>
+<section class="ink band" id="deliver" aria-label="Deadlines and checks"><div class="wrap"><div class="brow"><h2>Planned around your deadlines</h2><dl><div><dt>During play</dt><dd>Photos for your team to post</dd></div><div><dt>The same night</dt><dd>Highlights</dd></div><div><dt>The next day</dt><dd>The full edited set</dd></div></dl></div><div class="brow"><h2>Ready for your sideline</h2><dl><div><dt>Junior teams</dt><dd>ACT Working with Vulnerable People registered</dd></div><div><dt>Fully insured</dt><dd>Public liability and professional indemnity</dd></div><div><dt>Accredited</dt><dd>Hockey One League, all grounds, and Basketball ACT</dd></div></dl></div></div></section>
 
-  <section class="services" id="what-i-do"><div class="wrap">
-    <h2 class="big">What I do</h2>
+<section class="services" id="who"><div class="wrap">
+    <h2 class="big">Organisations I’ve worked with</h2>
     <div class="groups groups-5"><ul>
-        <li><a href="/services/#game-days">Game days</a><span>Rounds, finals, national championships</span></li>
-        <li><a href="/services/#media-days">Team portraits and media days</a><span>11 to 100 people per production</span></li>
-        <li><a href="/services/#events">Events</a><span>Expos, dinners, awards nights</span></li>
-        <li><a href="/services/#video">Video</a><span>Social clips, highlights, promos and motion graphics</span></li>
-        <li><a href="/services/#drone">Drone</a><span>Grounds, venues and events. I fly under CASA rules, hold a ReOC and RePL, and carry public liability and professional indemnity insurance.</span></li>
+        <li><a href="/work/">Canberra Chill</a><span>In 2025 Hockey ACT booked me to photograph the sponsors, guests and crowd at home games. I photographed the hockey as well. In 2026 they booked me for both.</span></li>
+        <li><a href="/work/">Hockey ACT, Under 21 National Championships</a><span>Hockey ACT invited me back as its team photographer: 12 matches over six shoot days in 2026, 398 edited photos. I delivered each day’s photos before the agreed deadline.</span></li>
+        <li><a href="/work/">AFL Canberra</a><span>10 grand finals over three game days in 2024. They booked me again for the 2026 media day.</span></li>
+        <li><a href="/work/">Click InFocus</a><span>I helped them photograph the 2026 Australian Under 14 Hockey Championships in Canberra.</span></li>
+        <li><a href="/work/">Invictus Australia</a><span>Defence Community Sport Expo, 2025. All 152 edited photos three days ahead of the brief, plus 15 aerial clips the same day. Invictus used ten in its national feature.</span></li>
+        <li><a href="/work/">ADF Netball Association</a><span>Photos and video at the national championships, December 2026.</span></li>
       </ul>
     </div>
+  <div class="say"><blockquote><p>“Many different angles and shots, covering all the key partners and showing our themes, great work.”</p><p class="by">Kate Holland, then Marketing Manager, Invictus Australia</p></blockquote>
+    <blockquote><p>“We appreciate your attention to detail and your commitment to meeting the brief’s prompts.”</p><p class="by">Finn Waters, AFL Canberra, September 2024</p></blockquote></div>
   </div></section>
 
+<section class="eye" id="community"><div class="wrap"><div class="sc-h"><h2 class="big">Sponsors, crowd and community</h2><p>There’s more to a season than the match. Hockey ACT, the Canberra Chill and an Invictus Australia partner published these photos.</p></div><div class="us-p sc-s"><figure class="ip"><a href="https://ipar.com.au/invictus-australia-defence-community-sports-expo-2025/" rel="noopener"><img src="/assets/home/use-ipar.jpg" alt="Two photos of visitors at the IPAR stall on IPAR’s website, with a photo credit to Lyle Holt" width="1365" height="635" loading="lazy" decoding="async"></a><figcaption>IPAR, Invictus Australia’s rehabilitation partner, used my photos of their stall at the Defence Community Sport Expo on their website, March 2025</figcaption></figure><figure class="p32"><a href="https://www.instagram.com/p/DfltuALgecc/" rel="noopener"><img src="/assets/home/use-ncm.jpg" alt="Car with Hockey ACT and National Capital Motors sponsor signage on the door" width="1600" height="1066" loading="lazy" decoding="async"></a><figcaption>Canberra Chill’s thank-you to their partner National Capital Motors, November 2026. The Chill <a href="https://www.instagram.com/p/Dg_NlAJnDAq/?img_index=2" rel="noopener">used the photo again in December</a></figcaption></figure></div><div class="us-p sc-u"><figure class="p43"><a href="https://www.instagram.com/p/DMouzm9BxBM/" rel="noopener"><img src="/assets/home/use-mentalhealth.jpg" alt="Two men’s hockey teams behind a Teammates for Life banner" width="1080" height="810" loading="lazy" decoding="async"></a><figcaption>Hockey ACT’s Mental Health Round post, 2025</figcaption></figure><figure class="p45"><a href="https://www.instagram.com/p/Dg858y8p2bR/" rel="noopener"><img src="/assets/home/use-officiating.jpg" alt="Hockey ACT 2027 officiating program launch post with two umpires" width="1080" height="1350" loading="lazy" decoding="async"></a><figcaption>Launch of the 2027 officiating program</figcaption></figure><figure class="p45"><a href="https://www.instagram.com/p/DccWnp-DVYn/" rel="noopener"><img src="/assets/home/use-ballpatrol.jpg" alt="Canberra Chill post calling for ball patrol volunteers at home games" width="708" height="886" loading="lazy" decoding="async"></a><figcaption>Canberra Chill’s call for ball patrol</figcaption></figure><figure class="a4"><img src="/assets/home/use-ar25-participation.jpg" alt="Participation report page with Hook in2 Hockey juniors, Hockey ACT Annual Report 2025" width="900" height="1273" loading="lazy" decoding="async"><figcaption>2025 annual report, junior participation</figcaption></figure><figure class="a4"><img src="/assets/home/use-ar25-crowd.jpg" alt="Financial statements page with the crowd on the hill, Hockey ACT Annual Report 2025" width="900" height="1273" loading="lazy" decoding="async"><figcaption>2025 annual report, the home crowd</figcaption></figure></div></div></section>
 
-  <section class="ink" id="about"><div class="wrap lyle">
+<section class="eye" id="media"><div class="wrap md"><div class="md-t"><h2 class="big">One media day, 27 weeks of posts</h2><p>I photographed 70 players from seven clubs in one day. AFL Canberra used the portraits every week from March to September 2026, in its posts, podcast covers and website articles.</p></div><figure class="md-f"><div class="film"><video src="/video/afl-canberra-media-day-2026-behind-the-lens-1080x1350-h264.mp4" poster="/assets/home/afl-bts-poster.jpg" preload="none" playsinline width="1080" height="1350" aria-label="Behind the scenes at the AFL Canberra media day, with the finished portraits"></video><button type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg>Watch, 35 seconds</span></button></div></figure><div class="md-p"><img src="/assets/home/md-226.jpg" alt="AFL Canberra player in a black and blue guernsey, holding a football" width="700" height="1050" loading="lazy" decoding="async"><img src="/assets/home/md-38.jpg" alt="AFL Canberra player in a red, white and black guernsey, smiling with the trophy" width="700" height="1050" loading="lazy" decoding="async"><img src="/assets/home/md-399.jpg" alt="AFL Canberra player in a black and gold guernsey, arms folded" width="700" height="1050" loading="lazy" decoding="async"></div></div><div class="wrap"><div class="us-r us-afl"><div class="us-t"><h3>The same portraits in AFL Canberra’s posts</h3></div><div class="us-p"><figure><a href="https://www.instagram.com/p/DZtongaDhFG/" rel="noopener"><img src="/images/v2/afl-podcast-12-post-540.jpg" alt="AFL Canberra podcast cover with seven media day portraits" width="540" height="540" loading="lazy" decoding="async"></a><figcaption>Podcast cover</figcaption></figure><figure class="p45"><a href="https://www.instagram.com/p/DdAxx5uD-lF/" rel="noopener"><img src="/images/v2/afl-instagram-gf-wrap-800.jpg" alt="AFL Canberra weekly wrap cover with two media day portraits" width="800" height="1000" loading="lazy" decoding="async"></a><figcaption>Weekly wrap</figcaption></figure><figure><a href="https://www.instagram.com/p/DWiN5LmDAIi/" rel="noopener"><img src="/images/v2/afl-instagram-performers-huddle-800.jpg" alt="AFL Canberra player of the round graphic with a media day portrait" width="800" height="800" loading="lazy" decoding="async"></a><figcaption>Performers of the round</figcaption></figure></div></div></div></section>
+
+<section class="eye" id="uses"><div class="wrap"><h2 class="big">Where Hockey ACT used my photos</h2><div class="us-r us-plan"><div class="us-t"><h3>Strategic plan and annual reports</h3><p>Two of my photos are on the cover of the <span style="white-space:nowrap">2025–28</span> strategic plan. The bottom right one is the umpires’ handshake. That day I asked beforehand what was planned and sat on the sideline opposite, because it told a bigger story than two teams walking on.</p><p>Others open sections of the 2024 and 2025 annual reports.</p></div><div class="us-p"><figure class="plan"><img src="/assets/home/use-plan.jpg" alt="Cover of the Hockey ACT Strategic Plan 2025 to 2028" width="1400" height="991" loading="lazy" decoding="async"><figcaption>Strategic plan. My photos are top right and bottom right</figcaption></figure></div><div class="us-p us-c"><figure class="a4"><img src="/assets/home/use-ar24-results.jpg" alt="Outdoor competition results page, Hockey ACT Annual Report 2024" width="900" height="1272" loading="lazy" decoding="async"><figcaption>2024 annual report, competition results</figcaption></figure><figure class="a4"><img src="/assets/home/use-ar25-facilities.jpg" alt="Facilities report page, Hockey ACT Annual Report 2025" width="900" height="1272" loading="lazy" decoding="async"><figcaption>2025 annual report, facilities</figcaption></figure></div></div><div class="us-r"><div class="us-t"><h3>From one national championship</h3><p>My photos from the 2026 Under 21 National Championships went into Hockey ACT’s wrap-up, its national selection announcement, its Under 18 Australian squad send-off and its coaching course ad.</p></div><div class="us-p"><figure class="p32"><a href="https://www.instagram.com/p/DX6TOhzEaVf/" rel="noopener"><img src="/assets/home/use-highs.jpg" alt="ACT player celebrating a goal at the Under 21 National Championships" width="1400" height="933" loading="lazy" decoding="async"></a><figcaption>“The Highs. The Lows.”, Hockey ACT’s post after the championships</figcaption></figure><figure class="p45"><a href="https://www.instagram.com/p/DcTESCagEcG/" rel="noopener"><img src="/assets/home/use-selection.jpg" alt="Post announcing Lucy Nash and Cameron Brick’s national under 21 selection" width="1080" height="1350" loading="lazy" decoding="async"></a><figcaption>Junior World Cup Qualifier selection</figcaption></figure><figure class="p45"><a href="https://www.instagram.com/p/DYBmoyjFLJt/" rel="noopener"><img src="/assets/home/use-course.jpg" alt="Hockey ACT Level One Coaching Course advertisement" width="700" height="875" loading="lazy" decoding="async"></a><figcaption>Coaching course ad</figcaption></figure></div></div></div></section>
+
+<section class="eye sp" id="sports"><div class="wrap"><h2 class="big">AFL, basketball and wrestling</h2><div class="spx"><div class="r1"><figure class="t"><img src="/assets/home/m-afl.jpg" alt="A player bends for the ball as two others lie on the grass behind it, the bench watching" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>AFL Canberra community women’s grand final, 2024</figcaption></figure><figure><img src="/assets/home/yokota-wrestling-wide.jpg" alt="Two wrestlers locked together, both faces hidden, with the referee standing behind them" width="1800" height="1200" loading="lazy" decoding="async"><figcaption>High school wrestling, Yokota, Japan</figcaption></figure></div><div class="r2"><figure><img src="/assets/home/yokota-basketball-wide.jpg" alt="A basketball player in mid-air under gym lights, seen from behind, number 10 on his back" width="1365" height="1260" loading="lazy" decoding="async"><figcaption>High school basketball, Yokota, Japan</figcaption></figure><figure class="t"><img src="/assets/home/m-ami.jpg" alt="Ami, a basketball player, holds the ball in a studio-lit portrait" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>Ami, studio lighting set up beside the court</figcaption></figure></div></div></div></section>
+
+<section class="ink films" id="films"><div class="wrap"><h2 class="big">Short films for social media</h2><div class="trio">
+<figure><div class="film"><video src="/assets/vid-millan-penalty-stroke.mp4" poster="/assets/home/millan-poster.jpg" preload="none" playsinline width="720" height="1280" aria-label="Gabrielle Millan is called off the bench and saves a penalty stroke"></video><button type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg>Watch, 44 seconds</span></button></div><figcaption><b>From a match</b>Gabrielle Millan came off the bench and saved a penalty stroke.</figcaption></figure>
+<figure><div class="film"><video src="/assets/vid-naomi-farewell.mp4" poster="/assets/home/naomi-poster.jpg" preload="none" playsinline width="720" height="1280" aria-label="Naomi Evans’s last game for the Canberra Chill, her goal and the hugs after"></video><button type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg>Watch, 30 seconds</span></button></div><figcaption><b>About a player</b>Naomi Evans’s last game for the Canberra Chill.</figcaption></figure>
+<figure><div class="film"><video src="/assets/vid-chill-fast-here.mp4" poster="/assets/home/fast-here-poster.jpg" preload="none" playsinline width="720" height="1280" aria-label="A coach talks a drill through over footage of Canberra Chill men training"></video><button type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg>Watch, 18 seconds</span></button></div><figcaption><b>At training</b>The Canberra Chill men’s coach on why a run matters.</figcaption></figure>
+</div></div></section>
+
+<section class="eye" id="eye"><div class="wrap"><h2 class="big">Who I am</h2><p class="lede">I don’t think athletes should have to wait until they’re elite to be seen. At every game I’m after a great sports photo I haven’t seen before, and the personal moments most people might not catch.</p><div class="sun"><figure><img src="/assets/home/ellie-kiss-mid.jpg" alt="A hockey player in grey and blue blows a kiss up to the stand after a goal" width="1800" height="1200" loading="lazy" decoding="async"><figcaption><p>Ellie had scored and celebrated with her sister. Running back, she looked up into the stand as if she was trying to catch someone’s eye, so I raised my camera again. Then she blew a kiss.</p><span>Ellie Baldwin, Women’s CL1 Grand Final, September 2026</span></figcaption></figure></div><div class="sun tw flip"><figure><div class="film"><video preload="none" playsinline poster="/assets/c/vid-ink-twins-poster.jpg" src="/assets/vid-ink-twins.mp4" width="1280" height="720" aria-label="Twins Ellie and Hunter Baldwin in a stop-motion film built from match photos"></video><button type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg>Watch, 21 seconds</span></button></div><figcaption><p>I’ve watched the twins for a couple of seasons: how each of them celebrates, and how they play off each other. Before this game they were fooling around with a ball. I was a long way back on a long lens, and they didn’t know I was there. Then came the goal. To me it was years of effort paying off for them both.</p><span>Ellie and Hunter Baldwin, Chill v Perth, November 2026. Made from my stills.</span></figcaption></figure></div><div class="pp"><figure><img src="/assets/home/k252.jpg" alt="Two opposing goalkeepers hold each other after a preliminary final, one with her eyes closed" width="1800" height="1199" loading="lazy" decoding="async"><figcaption><p>Sarah and Alyssa are close friends who trained together, and last season they both kept goal for the Chill. This time they were on opposite teams, and Alyssa’s had lost. I saw them coming towards each other in the handshake line and stayed on them, because I knew there’d be something special.</p><span>Sarah Steinhardt and Alyssa Smith, Hockey ACT preliminary final, September 2026</span></figcaption></figure><figure><img src="/assets/home/m510-crop.jpg" alt="Goalkeeper Gabrielle Millan, down on the turf, looks up with her stick behind her after the save as the penalty taker watches" width="1332" height="888" loading="lazy" decoding="async"><figcaption><p>I stayed wide so Gabby and the player taking the stroke were both in the frame, with room for whatever happened. The ball was flicked high. Gabby was down low, reached up and swatted it away.</p><span>Gabrielle Millan, Chill v HC Melbourne, October 2026</span></figcaption></figure></div></div></section>
+
+<section class="ink" id="about"><div class="wrap lyle">
     <figure class="origin">
       <video id="origin" muted playsinline preload="metadata" poster="/assets/ll-origin-poster.jpg?v=261126b" src="/assets/ll-origin.mp4?v=261126b" aria-label="Lyle Holt with his camera; the Lyle's Lens name orbits him and becomes the logo"></video>
       <div class="origin-controls"><button type="button" class="o-play">Play</button><button type="button" class="o-sound" aria-pressed="false">Sound on</button></div>
     </figure>
     <div>
-      <h2 class="big">Lyle Holt, Canberra</h2>
-      <p class="lede">I shoot photos and video for clubs, leagues and national competitions, delivering edited coverage their media teams can use across channels. My 2026 AFL Canberra media day portraits appeared in 85+ league Instagram posts, 15 league website articles, the league’s podcast artwork and 82+ club posts. Before photography, I spent 34 years in the Royal Australian Navy and Air Force.</p>
-      <p class="recog">Hockey One League media accreditation, all grounds · Basketball ACT photographer accreditation · CASA-licensed drone operator · <a href="https://www.linkedin.com/in/lyleholt/">Full background on LinkedIn</a> · <a href="/about/">More about me</a></p>
+      <h2 class="big">Working with me</h2>
+      <p class="lede">I shoot the photos, video and drone footage and edit them myself, so you brief one person. If you haven’t worked with me before, start with one match or one training session. I’ll quote to suit your season and budget.</p>
+      <p class="recog">CASA-licensed drone operator · 34 years in the Navy and Air Force · <a href="https://www.linkedin.com/in/lyleholt/">Full background on LinkedIn</a> · <a href="/about/">More about me</a></p>
       <div class="working">
-        <h3>Working with me</h3>
+        
         <ul>
-          <li>For events, I deliver an edited selection within 48 hours.</li>
-          <li>I’m your point of contact and shoot the photos, video and drone footage myself.</li>
-          <li>Organisation rights included. Sponsor use is licensed separately. I shoot with your website, social channels, media releases, annual reports and strategic plans in mind.</li>
-          <li>ACT Working with Vulnerable People registered</li>
-          <li>Public liability and professional indemnity insurance</li>
+          <li>Dinners, expos and other events: an edited selection within 48 hours.</li>
+                    <li>Your organisation can use the photos, and your current sponsors can share them on social media all season, boosted posts included.</li>
+          <li>If a sponsor wants one for an ad campaign, I’ll include it in your quote.</li>
+          
+          
+          
           <li>Canberra and Queanbeyan included, travel quoted before booking</li>
         </ul>
       </div>
     </div>
   </div></section>
 
-  <section class="ink talk-s" id="talk"><div class="wrap talk">
+<section class="ink talk-s" id="talk"><div class="wrap talk">
     <div>
-      <h2 class="big">Tell me what you’re working on.</h2>
+      <h2 class="big">Tell me what you’re working on</h2>
       <p class="lede">A short note is plenty. I reply within one business day.</p>
       <figure class="talk-portrait"><img src="/assets/lyle-portrait-b.jpg" alt="Lyle Holt in a dark jacket, lit by a warm pool of light" width="950" height="1376" loading="lazy"></figure>
     </div>
@@ -205,10 +180,6 @@
   <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer.</p>
   <p><a href="/portraits/">Profile portraits</a> · <a href="https://www.instagram.com/lyleslens/">Instagram</a> · Canberra, Ngunnawal Country</p>
 </footer>
-<script src="/page.js" defer></script><script src="/cube.js?v=261129j"></script>
-<script>
-  mountCube(document.getElementById('cube'), document.querySelector('.names'));
-</script>
-<script src="/form.js?v=261130b" defer></script>
-</body>
+<script src="/page.js" defer></script><script src="/form.js?v=261130b" defer></script>
+<script>document.querySelectorAll('.film').forEach(f=>{const v=f.querySelector('video'),b=f.querySelector('button');b.addEventListener('click',()=>{document.querySelectorAll('.film video').forEach(o=>o!==v&&o.pause());f.classList.add('on');v.controls=true;v.play();v.focus()})})</script></body>
 </html>
