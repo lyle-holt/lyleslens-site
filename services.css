@@ -53,6 +53,5 @@
 @media (max-width:820px){.svc-more{grid-template-columns:1fr}}
 #game-days .svc-more{grid-template-columns:repeat(6,minmax(0,1fr))}
 #game-days .svc-more figure{grid-column:span 2}
-#game-days .svc-more figure:nth-child(n+4){grid-column:span 3}
-@media (max-width:820px){#game-days .svc-more{grid-template-columns:1fr}#game-days .svc-more figure,#game-days .svc-more figure:nth-child(n+4){grid-column:auto}}
+@media (max-width:820px){#game-days .svc-more{grid-template-columns:1fr}#game-days .svc-more figure{grid-column:auto}}
 
