@@ -259,3 +259,12 @@
 #hockey-act .row2 .cd{margin-bottom:0}
 @media (min-width:821px){#hockey-act .row2.hk-proof{grid-column:2;grid-row:2}#hockey-act .row2.hk-voice{grid-column:1;grid-row:2}}
 @media (max-width:820px){#hockey-act .row2{border-top:0;padding-top:0}#hockey-act .wrap{row-gap:2rem}}
+
+/* ADF Netball Association: words and links only */
+.netball{border-top:2px solid var(--ink);padding-top:1.25rem;margin-bottom:clamp(2.5rem,5vw,3.5rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,3vw,2.5rem);align-items:start;scroll-margin-top:6rem}
+.netball h3{font-size:1.25rem;font-weight:600;margin-bottom:.6rem;text-wrap:balance}
+.netball p{font-size:1.125rem;color:var(--ink-soft);max-width:56ch;text-wrap:pretty}
+.netball .pub p{color:var(--ink);font-weight:600;margin-bottom:.35rem}
+.netball .links{list-style:none;font-size:1.125rem}
+.netball .links a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px;text-underline-offset:.25em}
+@media (max-width:820px){.netball{grid-template-columns:1fr;row-gap:1.25rem}}
