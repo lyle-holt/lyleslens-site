@@ -210,3 +210,37 @@
 .where img{aspect-ratio:auto}
 .where figcaption span{max-width:40ch;text-wrap:pretty}
 @media (max-width:820px){.where .trio{grid-template-columns:1fr}}
+
+/* Canberra Chill season block (17 Dec 2026): NSO reviewers' agreed layout; warm game-day set, then training films */
+.chill{padding:clamp(4rem,8vw,6rem) var(--gutter);border-top:1px solid var(--line,#D9DEE2)}
+.chill h2{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:600;letter-spacing:-.02em;line-height:1.08;margin-bottom:.75rem;text-wrap:balance}
+.chill .what{font-size:1.125rem;color:var(--ink-soft);max-width:52ch;margin-bottom:2.5rem;text-wrap:pretty}
+.chill h3{font-size:1.25rem;font-weight:600;margin:clamp(2.5rem,5vw,3.5rem) 0 1rem;border-top:2px solid var(--ink);padding-top:.7rem}
+.chill figure{margin:0}
+.chill img{display:block;width:100%;height:auto}
+.set6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.5rem,1.2vw,1rem)}
+.set6 img{aspect-ratio:3/2;object-fit:cover}
+.setcap{margin-top:1.25rem;font-size:1.125rem;color:var(--ink-soft);max-width:60ch}
+.setcap strong{color:var(--ink);font-weight:600}
+.setnote{margin-top:.5rem;font-size:1rem;color:var(--slate);max-width:60ch}
+.chill figcaption{margin-top:.6rem;font-size:1rem;color:var(--slate)}
+.chill figcaption span{display:block;color:var(--ink-soft);margin-top:.2rem;text-wrap:pretty}
+.chill .lead-film figcaption,.season-reels figcaption{font-weight:600;font-size:1.125rem;color:var(--ink)}
+.chill .lead-film figcaption span,.season-reels figcaption span{font-weight:400;font-size:1rem}
+.chill .squad{margin-bottom:clamp(2rem,4vw,3rem)}
+.chill video{display:block;width:100%;height:auto;background:#000}
+.chill .lead-film video{aspect-ratio:16/9}
+.season-reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem);margin-top:clamp(2rem,4vw,3rem);align-items:start}
+.season-reels video{aspect-ratio:9/16}
+.season-reels .keeper{grid-column:1 / -1;max-width:46rem}
+@media (max-width:820px){
+  .set6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .season-reels{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:821px){.chill .squad{max-width:52rem}.chill .lead-film{max-width:64rem}.season-reels{max-width:64rem}.season-reels .keeper{max-width:40rem}}
+/* 17 Dec: the save leads the Chill game-day set as its hero (Lyle); the other five run beneath */
+.set6{grid-template-columns:repeat(5,minmax(0,1fr))}
+.set6 .lead{grid-column:1 / -1;margin-bottom:clamp(.5rem,1vw,.75rem)}
+.set6 .lead img{aspect-ratio:auto}
+@media (min-width:821px){.set6{max-width:64rem}}
+@media (max-width:820px){.set6{grid-template-columns:repeat(2,minmax(0,1fr))}}
