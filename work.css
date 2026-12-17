@@ -250,5 +250,12 @@
 .job .wrap.dayrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.75rem,1.5vw,1rem);margin-top:clamp(2.5rem,5vw,3.5rem);border-top:1px solid #CFD5D9;padding-top:1.25rem}
 .dayrow figure{margin:0}.dayrow img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.dayrow figcaption{margin-top:.6rem;font-size:1rem;color:var(--slate)}
 @media (max-width:820px){.job .wrap.dayrow{grid-template-columns:1fr 1fr}}
-.includes{padding:clamp(2.5rem,5vw,3.5rem) 0;border-top:1px solid #D9DEE2}.includes p{font-size:1.125rem;max-width:62ch;color:var(--ink-soft);text-wrap:pretty}.includes a{font-weight:600;color:var(--ink);margin-left:.25rem}
+.includes{padding:clamp(2.5rem,5vw,3.5rem) var(--gutter);border-top:1px solid #D9DEE2}.includes p{font-size:1.125rem;max-width:62ch;color:var(--ink-soft);text-wrap:pretty}.includes a{font-weight:600;color:var(--ink);margin-left:.25rem}
 .job .what:has(+ .what){margin-bottom:1rem}
+/* Hockey ACT (17 Dec): proof and quotes form a second row under the photo and intro, so neither column runs long */
+#hockey-act .row2{border-top:1px solid #CFD5D9;padding-top:1.25rem}
+#hockey-act .row2 > .ledger.uses{margin-top:0}
+#hockey-act .row2 > .job-quote{margin-top:.25rem}
+#hockey-act .row2 .cd{margin-bottom:0}
+@media (min-width:821px){#hockey-act .row2.hk-proof{grid-column:2;grid-row:2}#hockey-act .row2.hk-voice{grid-column:1;grid-row:2}}
+@media (max-width:820px){#hockey-act .row2{border-top:0;padding-top:0}#hockey-act .wrap{row-gap:2rem}}
