@@ -10,14 +10,21 @@
   const btn = f.querySelector('button[type=submit]');
   const started = Date.now();
 
-  if (ENDPOINT && SITEKEY) {
+  // Turnstile loads on the visitor's first touch of the form, not on page load. Its iframe is a
+  // "Checking your Browser…" page marked noindex, and crawlers that render the page (AI search
+  // tools, scrapers) were reading it as the site's own content (18 Dec 2026).
+  let tsLoaded = false;
+  const loadTurnstile = () => {
+    if (tsLoaded || !(ENDPOINT && SITEKEY)) return;
+    tsLoaded = true;
     const box = document.createElement('div');
     box.className = 'cf-turnstile'; box.dataset.sitekey = SITEKEY; box.dataset.theme = 'dark';
     btn.parentElement.before(box);
     const s = document.createElement('script');
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js'; s.async = true; s.defer = true;
     document.head.appendChild(s);
-  }
+  };
+  ['focusin', 'pointerdown', 'keydown'].forEach(ev => f.addEventListener(ev, loadTurnstile, { once: true }));
 
   const val = n => (f.elements[n] ? String(f.elements[n].value || '').trim() : '');
   const services = () => [...f.querySelectorAll('input[name=service]:checked')].map(i => i.value).join(', ');
@@ -42,7 +49,7 @@
     }
 
     const token = (window.turnstile && window.turnstile.getResponse()) || val('cf-turnstile-response');
-    if (!token) { msg.textContent = 'Tick “Verify you are human” above, then send again.'; return; }
+    if (!token) { loadTurnstile(); msg.textContent = 'Tick “Verify you are human” above, then send again.'; return; }
     const data = new URLSearchParams({
       name: val('name'), org: val('org'), email: val('email'), services: services(), when: val('when'), need: val('need'),
       website: val('website'), started: String(started), page: location.pathname,
