@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy | Lyle's Lens</title>
+<meta name="description" content="How Lyle's Lens handles the details you send and the photos of your athletes.">
+<link rel="canonical" href="https://lyleslens.com/privacy/">
+<link rel="stylesheet" href="/site.css?v=261130a">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1S16LPGESH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1S16LPGESH');
+  // Enquiry tracking: every enquiry path on this site is a mailto link, which GA4 does not measure natively.
+  // One event per click, and the only enquiry listener on the site (nav.js no longer sends one).
+  // Discovery Audit enquiries send discovery_audit_click (the key event set up 2026-09-07);
+  // every other enquiry (shoot, media day, portrait, aerial, general) sends email_click.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var m = href.match(/[?&]subject=([^&]*)/);
+    var subject = m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '(none)';
+    var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    var isAudit = /discovery audit/i.test(subject) || /discovery audit/i.test(text);
+    gtag('event', isAudit ? 'discovery_audit_click' : 'email_click', {
+      link_url: href,
+      link_subject: subject,
+      link_text: text,
+      page_path: window.location.pathname
+    });
+  }, true);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="nav"><a class="mark af" href="/">Lyle’s <b>Lens</b></a>
+  <ul><li class="keep"><a class="af" href="/work/">Work</a></li><li class="keep"><a class="af" href="/services/">Services</a></li><li class="keep"><a class="af" href="/about/">About</a></li><li class="keep"><a class="btn af" href="/#talk">Talk to Lyle</a></li></ul></header>
+<main id="main"><section><div class="wrap privacy" style="max-width:68ch;padding-block:4rem">
+<style>.privacy h2{margin-top:2.2rem;margin-bottom:.6rem}.privacy p{margin-bottom:1rem}</style>
+<h1>Privacy</h1>
+<p>Lyle’s Lens is Lyle Holt, a sole trader in Canberra (ABN 57 335 846 757).</p>
+<h2>What you send me</h2>
+<p>The enquiry form sends your name, organisation, email and message to me. I use them only to reply and to quote, and I don’t share or sell them. A spam check from Cloudflare loads when you start typing in the form.</p>
+<p>The site uses Google Analytics to count visits. It doesn’t give me your name or email. Google and Cloudflare may process this data outside Australia.</p>
+<h2>Photos of your athletes</h2>
+<p>Your gallery is private and shared only with the people you name. Unless we agree otherwise before coverage, I keep it for at least three years, and I’ll delete it sooner if you ask. Anyone without consent is kept out of everything I deliver and off my own website, social media and competition entries. I delete any photo I hold on request, unless the law requires me to keep it.</p>
+<h2>Ask me</h2>
+<p>To see, correct or delete anything I hold about you, email <a href="mailto:lyle.holt@lyleslens.com">lyle.holt@lyleslens.com</a>.</p>
+</div></section></main>
+<footer>
+  <p class="facts">Lyle’s Lens is Lyle Holt, a Canberra sports photographer and videographer.</p>
+  <p><a href="/portraits/">Profile portraits</a> · <a href="https://www.instagram.com/lyleslens/">Instagram</a> </p>
+  <p>Canberra, Ngunnawal Country</p>
+  <p class="legal">ABN 57 335 846 757 · <a href="/privacy/">Privacy</a></p>
+</footer>
+</body>
+</html>
